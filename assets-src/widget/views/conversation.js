@@ -47,6 +47,27 @@ export function conversationView( log, options ) {
 		log.scrollTop = log.scrollHeight;
 	};
 
+	// Scrolls the log so an element's start (e.g. a form's title) is in view,
+	// smoothly unless the visitor prefers reduced motion. Only the log scrolls,
+	// never the page.
+	const scrollToStart = ( element ) => {
+		const top = Math.max(
+			0,
+			log.scrollTop +
+				element.getBoundingClientRect().top -
+				log.getBoundingClientRect().top -
+				8
+		);
+		const reduce =
+			typeof window.matchMedia === 'function' &&
+			window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches;
+		if ( typeof log.scrollTo === 'function' ) {
+			log.scrollTo( { top, behavior: reduce ? 'auto' : 'smooth' } );
+		} else {
+			log.scrollTop = top;
+		}
+	};
+
 	// Keyboard users keep their place: while focus is in the chat view (or the
 	// control they used just disappeared), it moves to the next control shown.
 	// Someone typing in the composer keeps typing.
@@ -218,17 +239,26 @@ export function conversationView( log, options ) {
 			}
 			submitter.prepare();
 			clearReplies();
-			show(
-				formView( form, {
-					consent: config.consent,
-					i18n: config.i18n,
-					send: ( payload ) => submitter.submit( formId, payload ),
-					onSuccess: async ( message ) => {
-						await view.bot( message );
-						view.end();
-					},
-				} )
+			const element = formView( form, {
+				consent: config.consent,
+				i18n: config.i18n,
+				send: ( payload ) => submitter.submit( formId, payload ),
+				onSuccess: async ( message ) => {
+					await view.bot( message );
+					view.end();
+				},
+			} );
+			// Focus moves in when the visitor is using the widget; the admin
+			// preview never pulls focus in from the admin form.
+			const active = log.getRootNode().activeElement;
+			log.append( element );
+			scrollToStart( element );
+			const field = element.querySelector(
+				'input:not([tabindex="-1"]),select,textarea'
 			);
+			if ( field && ( active || ! options.keepFocus ) ) {
+				field.focus( { preventScroll: true } );
+			}
 		},
 
 		/**

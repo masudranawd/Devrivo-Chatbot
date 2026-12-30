@@ -106,6 +106,66 @@ describe( 'forms in the widget', () => {
 		expect( host.shadowRoot.activeElement ).toBe( $( '[name="name"]' ) );
 	} );
 
+	describe( 'when the form opens', () => {
+		const original = window.matchMedia;
+		let formRect;
+
+		beforeEach( () => {
+			// jsdom has no layout: the log starts at 100px, the form at 420px.
+			const log = $( '.dc-msgs' );
+			log.scrollTop = 50;
+			log.getBoundingClientRect = () => ( { top: 100 } );
+			log.scrollTo = vi.fn();
+			formRect = vi
+				.spyOn(
+					window.HTMLFormElement.prototype,
+					'getBoundingClientRect'
+				)
+				.mockReturnValue( { top: 420 } );
+		} );
+
+		afterEach( () => {
+			formRect.mockRestore();
+			window.matchMedia = original;
+		} );
+
+		it( 'scrolls the log to the form title smoothly and focuses the first field', () => {
+			window.matchMedia = vi.fn( () => ( { matches: false } ) );
+			const focus = vi.spyOn(
+				window.HTMLInputElement.prototype,
+				'focus'
+			);
+
+			$( '.dc-row[data-action="contact"]' ).click();
+
+			// 50 (already scrolled) + 420 - 100 - 8 (breathing room).
+			expect( $( '.dc-msgs' ).scrollTo ).toHaveBeenLastCalledWith( {
+				top: 362,
+				behavior: 'smooth',
+			} );
+			expect( window.matchMedia ).toHaveBeenCalledWith(
+				'(prefers-reduced-motion: reduce)'
+			);
+			expect( host.shadowRoot.activeElement ).toBe(
+				$( '[name="name"]' )
+			);
+			// Focusing must not scroll the title out of view again.
+			expect( focus ).toHaveBeenCalledWith( { preventScroll: true } );
+			focus.mockRestore();
+		} );
+
+		it( 'jumps without animation when the visitor prefers reduced motion', () => {
+			window.matchMedia = vi.fn( () => ( { matches: true } ) );
+
+			$( '.dc-row[data-action="contact"]' ).click();
+
+			expect( $( '.dc-msgs' ).scrollTo ).toHaveBeenLastCalledWith( {
+				top: 362,
+				behavior: 'auto',
+			} );
+		} );
+	} );
+
 	it( 'shows the success message and "Back to menu" after sending', async () => {
 		$( '.dc-row[data-action="contact"]' ).click();
 		$( '[name="name"]' ).value = 'Ann';
