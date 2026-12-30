@@ -107,26 +107,29 @@ export function formView( form, { consent, i18n, send, onSuccess } ) {
 		'aria-required': 'true',
 	} );
 	controls.consent = consentBox;
+	// The label wraps the checkbox, so the whole row is the click/tap target.
 	const consentRow = h( 'div', { class: 'dc-field dc-consent' }, [
-		consentBox,
-		h(
-			'label',
-			{ for: `${ uid }-consent` },
-			[
-				consent.text,
-				policyUrl
-					? [
-							' ',
-							h( 'a', {
-								href: policyUrl,
-								target: '_blank',
-								rel: 'noopener noreferrer',
-								text: `${ consent.policyLabel } ${ i18n.new_tab }`,
-							} ),
-						]
-					: [],
-			].flat()
-		),
+		h( 'label', { class: 'dc-consent-label', for: `${ uid }-consent` }, [
+			consentBox,
+			h(
+				'span',
+				{ class: 'dc-consent-text' },
+				[
+					consent.text,
+					policyUrl
+						? [
+								' ',
+								h( 'a', {
+									href: policyUrl,
+									target: '_blank',
+									rel: 'noopener noreferrer',
+									text: `${ consent.policyLabel } ${ i18n.new_tab }`,
+								} ),
+							]
+						: [],
+				].flat()
+			),
+		] ),
 		errorFor( 'consent' ),
 	] );
 

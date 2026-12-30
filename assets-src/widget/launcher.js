@@ -30,7 +30,6 @@ export const baseCss = `
 	--dc-fs-button:max(12px,calc(14px * var(--dc-scale)));--dc-fw-button:500;--dc-lh-button:1.35;--dc-ls-button:0;
 	--dc-fs-label:max(12px,calc(13px * var(--dc-scale)));--dc-fw-label:400;--dc-lh-label:1.45;--dc-ls-label:0;
 	--dc-fs-meta:max(12px,calc(12px * var(--dc-scale)));--dc-fw-meta:500;--dc-lh-meta:1.4;--dc-ls-meta:0;
-	--dc-ls-wide:1px;
 	font-family:var(--dc-font-system);
 	font-size:var(--dc-fs-body);font-weight:var(--dc-fw-body);line-height:var(--dc-lh-body);letter-spacing:var(--dc-ls-body);
 	color:var(--dc-ink);font-style:normal;text-transform:none;text-align:start;
@@ -45,6 +44,8 @@ export const baseCss = `
 /* :where() keeps these resets below every component rule. */
 .dc :where(button,input,select,textarea){font:inherit;letter-spacing:inherit}
 .dc :where(button){cursor:pointer;margin:0}
+/* Actions that open a URL are <a>: they look like their button versions. */
+.dc :where(a){color:inherit;text-decoration:none}
 .dc :where(h2,h3){margin:0;font-size:var(--dc-fs-title);font-weight:var(--dc-fw-title);line-height:var(--dc-lh-title);letter-spacing:var(--dc-ls-title)}
 .dc :focus-visible{outline:3px solid var(--dc-focus);outline-offset:2px}
 .dc-launcher{

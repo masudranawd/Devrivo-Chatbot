@@ -34,7 +34,7 @@ export const widgetCss = `
 .dc-pop > :nth-child(5){transition-delay:.12s}
 .dc-pop > :nth-child(n+6){transition-delay:.15s}
 .dc-pop-close{width:44px;height:44px;border-radius:50%;border:0;background:var(--dc-card);color:var(--dc-ink);display:grid;place-items:center;margin-block-end:6px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
-.dc-chip{border:0;background:var(--dc-card);color:var(--dc-ink);font-size:var(--dc-fs-button);font-weight:var(--dc-fw-button);line-height:var(--dc-lh-button);letter-spacing:var(--dc-ls-button);padding:12px 16px;border-radius:14px 14px 4px 14px;box-shadow:0 6px 18px rgba(0,0,0,.14);text-align:start}
+.dc-chip{display:block;text-decoration:none;border:0;background:var(--dc-card);color:var(--dc-ink);font-size:var(--dc-fs-button);font-weight:var(--dc-fw-button);line-height:var(--dc-lh-button);letter-spacing:var(--dc-ls-button);padding:12px 16px;border-radius:14px 14px 4px 14px;box-shadow:0 6px 18px rgba(0,0,0,.14);text-align:start}
 .dc[data-position="left"] .dc-chip{border-radius:14px 14px 14px 4px}
 .dc-chip:hover{background:var(--dc-surface)}
 .dc-urgent{color:var(--dc-danger)}
@@ -58,11 +58,12 @@ export const widgetCss = `
 
 /* Home */
 .dc-home{overflow-y:auto}
-.dc-hero{position:relative;padding:22px 22px 70px;color:var(--dc-on-primary);background:linear-gradient(180deg,var(--dc-primary) 0%,var(--dc-primary-2) 70%,var(--dc-surface) 100%)}
+/* Solid primary behind all hero text (contrast); the fade only runs in the bottom padding, under the cards. */
+.dc-hero{position:relative;padding:22px 22px 70px;color:var(--dc-on-primary);background:linear-gradient(180deg,var(--dc-primary) calc(100% - 70px),var(--dc-primary-2) calc(100% - 35px),var(--dc-surface) 100%)}
 .dc-hero-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-block-end:28px;min-height:36px}
 .dc-brand{font-size:var(--dc-fs-title);font-weight:var(--dc-fw-title);line-height:var(--dc-lh-title);letter-spacing:var(--dc-ls-title)}
 .dc-greet{font-size:var(--dc-fs-greeting);font-weight:var(--dc-fw-greeting);line-height:var(--dc-lh-greeting);letter-spacing:var(--dc-ls-greeting);margin:0;opacity:.85}
-.dc-welcome{font-size:var(--dc-fs-button);font-weight:var(--dc-fw-button);line-height:var(--dc-lh-greeting);letter-spacing:var(--dc-ls-wide);margin:2px 0 0}
+.dc-welcome{font-size:var(--dc-fs-button);font-weight:var(--dc-fw-button);line-height:var(--dc-lh-label);letter-spacing:var(--dc-ls-label);margin:4px 0 0}
 .dc-home-body{padding:0 18px 18px;margin-block-start:-50px;position:relative;display:flex;flex-direction:column;gap:14px}
 .dc-ask{display:flex;align-items:center;gap:14px;width:100%;padding:16px;border:0;border-radius:var(--dc-card-radius);background:var(--dc-card);color:var(--dc-ink);text-align:start;box-shadow:0 8px 24px rgba(20,40,35,.1)}
 .dc-ask strong{display:block;font-size:var(--dc-fs-body);font-weight:var(--dc-fw-title);line-height:var(--dc-lh-body);letter-spacing:var(--dc-ls-body)}
@@ -70,7 +71,7 @@ export const widgetCss = `
 .dc-ask svg{margin-inline-start:auto;color:var(--dc-ink-soft)}
 .dc-list{margin:0;padding:0;list-style:none;background:var(--dc-card);border-radius:var(--dc-card-radius);overflow:hidden;box-shadow:0 2px 10px rgba(20,40,35,.05)}
 .dc-list li + li{border-block-start:1px solid var(--dc-line)}
-.dc-row{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:15px 16px;border:0;background:none;color:var(--dc-ink);font-size:var(--dc-fs-button);font-weight:var(--dc-fw-button);line-height:var(--dc-lh-button);letter-spacing:var(--dc-ls-button);text-align:start}
+.dc-row{display:flex;text-decoration:none;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:15px 16px;border:0;background:none;color:var(--dc-ink);font-size:var(--dc-fs-button);font-weight:var(--dc-fw-button);line-height:var(--dc-lh-button);letter-spacing:var(--dc-ls-button);text-align:start}
 .dc-row:hover{background:var(--dc-surface)}
 .dc-row svg{flex:none;color:var(--dc-ink-soft)}
 .dc-row.dc-urgent{color:var(--dc-danger)}
@@ -142,11 +143,11 @@ export const widgetCss = `
 .dc-field textarea{resize:vertical;min-height:84px}
 .dc-field input:focus-visible,.dc-field select:focus-visible,.dc-field textarea:focus-visible{outline:2px solid var(--dc-focus);outline-offset:0;border-color:transparent}
 .dc-field [aria-invalid]{border-color:var(--dc-danger)}
-.dc-consent{flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:8px}
-.dc-consent input{width:auto;margin-block-start:3px;flex:none}
-.dc-consent label{font-size:var(--dc-fs-label);font-weight:var(--dc-fw-label);line-height:var(--dc-lh-label);letter-spacing:var(--dc-ls-label)}
+/* Consent: the label wraps the checkbox, so the whole row (at least 24px high) is the tap target;
+   the box lines up with the first line of text and the text wraps beside it (grid, so RTL mirrors). */
+.dc-consent .dc-consent-label{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:start;min-block-size:24px;padding-block:3px;cursor:pointer;font-size:var(--dc-fs-label);font-weight:var(--dc-fw-label);line-height:var(--dc-lh-label);letter-spacing:var(--dc-ls-label)}
+.dc-field .dc-consent-label input{inline-size:18px;block-size:18px;margin:0;margin-block-start:max(0px,calc((var(--dc-lh-label) * var(--dc-fs-label) - 18px) / 2));padding:0;accent-color:var(--dc-primary);cursor:pointer}
 .dc-consent a{color:inherit;text-decoration:underline}
-.dc-consent .dc-error{flex-basis:100%}
 .dc-req{color:var(--dc-danger)}
 .dc-error,.dc-form-status{margin:0;font-size:var(--dc-fs-label);font-weight:var(--dc-fw-label);line-height:var(--dc-lh-label);letter-spacing:var(--dc-ls-label);color:var(--dc-danger)}
 .dc-form-status:empty{display:none}
