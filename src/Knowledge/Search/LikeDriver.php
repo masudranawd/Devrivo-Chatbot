@@ -116,7 +116,7 @@ final class LikeDriver implements SearchDriverInterface {
 		$select = implode( ' + ', $score );
 
 		// phpcs:disable WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.UnfinishedPrepare, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- $select and $where only add %s placeholders.
-		$rows = $wpdb->get_results( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table; visitor queries are never cached or stored.
+		$rows = $wpdb->get_results( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, PluginCheck.Security.DirectDB.UnescapedDBParameter -- Custom table, visitor queries never cached; $select/$where are fixed SQL + array_fill %s placeholders, values go through $wpdb->prepare().
 			$wpdb->prepare(
 				"SELECT id, source, object_id, source_key, title, content, ({$select}) AS score
 				FROM %i WHERE {$where}
