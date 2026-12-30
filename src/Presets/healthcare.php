@@ -182,7 +182,7 @@ return array(
 					),
 					'closed'    => array(
 						'type'    => 'action',
-						'text'    => __( 'The practice may be closed right now. For urgent advice, please contact your local out-of-hours dental service. You can also message us on WhatsApp and the team will reply as soon as they can.', 'devrivo-chatbot' ),
+						'text'    => __( 'The practice may be closed right now. For urgent advice, please contact your local out-of-hours service. You can also message us on WhatsApp and the team will reply as soon as they can.', 'devrivo-chatbot' ),
 						'actions' => array( 'whatsapp_practice', 'callback' ),
 					),
 				),

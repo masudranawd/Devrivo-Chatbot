@@ -86,7 +86,7 @@ export function applyTheme( root, settings ) {
 }
 
 /**
- * Avatar circle: the uploaded image, or the default pearl.
+ * Avatar circle: the uploaded image, or the default gradient avatar.
  *
  * @param {string} url  Safe image URL or ''.
  * @param {string} size '' (46px), 'sm' or 'xs'.

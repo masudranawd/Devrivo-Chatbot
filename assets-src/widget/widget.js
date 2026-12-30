@@ -37,6 +37,8 @@ import { popoverView } from './views/popover';
 /**
  * Event dispatched on the host element whenever a quick action runs (menu,
  * popover, offer, flow). detail: { id, type }. For other scripts, e.g. analytics.
+ *
+ * @since 1.0.0
  */
 export const ACTION_EVENT = 'devrivo-chatbot:action';
 

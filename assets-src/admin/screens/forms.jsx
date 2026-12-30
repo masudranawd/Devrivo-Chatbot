@@ -154,7 +154,7 @@ export default function Forms( { notify, setDirty } ) {
 					<>
 						<p className="description">
 							{ sprintf(
-								/* translators: %s: Form ID. */
+								/* translators: %s: Item ID. */
 								__( 'ID: %s', 'devrivo-chatbot' ),
 								current
 							) }
@@ -238,7 +238,7 @@ export default function Forms( { notify, setDirty } ) {
 													size="small"
 													icon="arrow-up-alt2"
 													label={ sprintf(
-														/* translators: %s: Field label. */
+														/* translators: %s: Item name. */
 														__(
 															'Move “%s” up',
 															'devrivo-chatbot'
@@ -261,7 +261,7 @@ export default function Forms( { notify, setDirty } ) {
 													size="small"
 													icon="arrow-down-alt2"
 													label={ sprintf(
-														/* translators: %s: Field label. */
+														/* translators: %s: Item name. */
 														__(
 															'Move “%s” down',
 															'devrivo-chatbot'
@@ -309,7 +309,7 @@ export default function Forms( { notify, setDirty } ) {
 										</div>
 										<p className="description">
 											{ sprintf(
-												/* translators: %s: Field ID. */
+												/* translators: %s: Item ID. */
 												__(
 													'ID: %s',
 													'devrivo-chatbot'

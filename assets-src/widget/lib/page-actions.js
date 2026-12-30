@@ -23,8 +23,8 @@ export function normalizePath( value ) {
 }
 
 /**
- * The current path relative to the site home: "/pearl/about/" with the home
- * "/pearl/" becomes "/about/".
+ * The current path relative to the site home: "/site/about/" with the home
+ * "/site/" becomes "/about/".
  *
  * @param {string} pathname location.pathname.
  * @param {string} homePath Path of the site home.

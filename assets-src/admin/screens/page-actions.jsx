@@ -104,7 +104,7 @@ export function RuleCard( {
 								size="small"
 								icon="arrow-up-alt2"
 								label={ sprintf(
-									/* translators: %s: Rule name. */
+									/* translators: %s: Item name. */
 									__( 'Move “%s” up', 'devrivo-chatbot' ),
 									name
 								) }
@@ -116,7 +116,7 @@ export function RuleCard( {
 								size="small"
 								icon="arrow-down-alt2"
 								label={ sprintf(
-									/* translators: %s: Rule name. */
+									/* translators: %s: Item name. */
 									__( 'Move “%s” down', 'devrivo-chatbot' ),
 									name
 								) }
@@ -242,7 +242,7 @@ export function RuleCard( {
 											size="small"
 											icon="arrow-up-alt2"
 											label={ sprintf(
-												/* translators: %s: Action label. */
+												/* translators: %s: Item name. */
 												__(
 													'Move “%s” up',
 													'devrivo-chatbot'
@@ -265,7 +265,7 @@ export function RuleCard( {
 											size="small"
 											icon="arrow-down-alt2"
 											label={ sprintf(
-												/* translators: %s: Action label. */
+												/* translators: %s: Item name. */
 												__(
 													'Move “%s” down',
 													'devrivo-chatbot'
@@ -297,7 +297,7 @@ export function RuleCard( {
 											}
 										>
 											{ sprintf(
-												/* translators: %s: Action label. */
+												/* translators: %s: Item name. */
 												__(
 													'Remove “%s”',
 													'devrivo-chatbot'

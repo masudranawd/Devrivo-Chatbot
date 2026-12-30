@@ -1,0 +1,3500 @@
+# Copyright (C) 2026 DevRivo
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-30T06:14:31+00:00\n"
+"Project-Id-Version: DevRivo Chatbot 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/devrivo-chatbot\n"
+"X-Domain: devrivo-chatbot\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: devrivo-chatbot.php:3
+#: src/Admin/AdminPage.php:82
+#: src/Admin/AdminPage.php:83
+#: assets-src/admin/app.jsx:196
+msgid "DevRivo Chatbot"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: devrivo-chatbot.php:4
+msgid "https://github.com/masudranawd/Devrivo-Chatbot"
+msgstr ""
+
+#. Description of the plugin
+#: devrivo-chatbot.php:5
+msgid "A free, customisable AI assistant for any WordPress site. Answers questions from your content, captures leads and guides visitors."
+msgstr ""
+
+#. Author of the plugin
+#: devrivo-chatbot.php:9
+msgid "DevRivo"
+msgstr ""
+
+#. translators: 1: Required PHP version. 2: Current PHP version.
+#: devrivo-chatbot.php:51
+#, php-format
+msgid "DevRivo Chatbot requires PHP %1$s or newer. This site runs PHP %2$s, so the plugin stays inactive until PHP is updated."
+msgstr ""
+
+#: src/Admin/AdminPage.php:142
+msgid "DevRivo Chatbot settings need JavaScript. Please turn on JavaScript in your browser and reload this page."
+msgstr ""
+
+#: src/Admin/AdminPage.php:188
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/AdminPage.php:204
+msgid "Source code on GitHub"
+msgstr ""
+
+#: src/Admin/LeadsExport.php:67
+msgid "Sorry, you are not allowed to export leads."
+msgstr ""
+
+#: src/Admin/SetupController.php:58
+msgid "Setup step to resume at."
+msgstr ""
+
+#: src/Admin/SetupController.php:70
+msgid "Also turn the chat widget on."
+msgstr ""
+
+#: src/Admin/SetupNotice.php:94
+msgid "DevRivo Chatbot is installed."
+msgstr ""
+
+#: src/Admin/SetupNotice.php:95
+msgid "A short setup gets your assistant working in about five minutes."
+msgstr ""
+
+#: src/Admin/SetupNotice.php:97
+#: assets-src/admin/screens/dashboard.jsx:145
+msgid "Set up your assistant"
+msgstr ""
+
+#: src/Admin/SiteScan.php:162
+msgid "WooCommerce is active, so this looks like an online shop."
+msgstr ""
+
+#: src/Admin/SiteScan.php:163
+msgid "A dedicated e-commerce preset arrives in version 1.1. Until then, Business works well for shops."
+msgstr ""
+
+#. translators: %s: Keyword found.
+#: src/Admin/SiteScan.php:169
+#, php-format
+msgid "Your site title mentions “%s”."
+msgstr ""
+
+#. translators: %s: Keyword found.
+#: src/Admin/SiteScan.php:171
+#, php-format
+msgid "Your tagline mentions “%s”."
+msgstr ""
+
+#. translators: 1: Page title, 2: Keyword found (kept as %s).
+#: src/Admin/SiteScan.php:178
+#, php-format
+msgid "The page “%1$s” mentions “%2$s”."
+msgstr ""
+
+#: src/Admin/SiteScan.php:210
+msgid "No industry keywords were found, so the general Business preset is a good start."
+msgstr ""
+
+#: src/Admin/TransferController.php:85
+msgid "The exported file: { meta, settings }."
+msgstr ""
+
+#: src/Admin/TransferController.php:90
+msgid "Sections to import. Empty for every section in the file."
+msgstr ""
+
+#: src/Admin/TransferController.php:99
+msgid "Keep this site's page IDs, avatar and AI connection instead of the file's."
+msgstr ""
+
+#: src/Admin/TransferController.php:149
+#: assets-src/admin/lib/transfer.js:99
+msgid "The file is too large. Settings files are at most 1 MB."
+msgstr ""
+
+#. translators: %s: Settings section name.
+#: src/Admin/TransferController.php:170
+#, php-format
+msgid "The file has no \"%s\" section."
+msgstr ""
+
+#: src/Admin/TransferController.php:179
+msgid "The file contains no settings to import."
+msgstr ""
+
+#: src/Admin/TransferController.php:217
+#: assets-src/admin/lib/transfer.js:107
+msgid "This is not a DevRivo Chatbot settings file."
+msgstr ""
+
+#: src/Admin/TransferController.php:220
+msgid "The settings file is damaged: its version is missing."
+msgstr ""
+
+#: src/Admin/TransferController.php:223
+#: assets-src/admin/lib/transfer.js:111
+msgid "This file comes from a newer version of DevRivo Chatbot. Update the plugin, then import it again."
+msgstr ""
+
+#: src/Admin/TransferController.php:226
+#: assets-src/admin/lib/transfer.js:115
+msgid "The settings file is damaged: it contains no settings."
+msgstr ""
+
+#: src/AI/ChatEngine.php:263
+#: src/Core/Frontend/WidgetConfig.php:400
+msgid "I couldn’t find that on our website. Would you like the team to get back to you about it?"
+msgstr ""
+
+#: src/AI/ChatEngine.php:273
+#: src/Core/Frontend/WidgetConfig.php:399
+msgid "Here is what I found on our website:"
+msgstr ""
+
+#: src/AI/Models.php:44
+msgid "The WordPress AI Client is not available."
+msgstr ""
+
+#: src/AI/Models.php:50
+msgid "This AI provider is not installed."
+msgstr ""
+
+#: src/AI/Models.php:68
+msgid "The model list could not be loaded."
+msgstr ""
+
+#. translators: %d: Maximum length.
+#: src/Core/Frontend/ChatController.php:125
+#, php-format
+msgid "The message must be between 1 and %d characters long."
+msgstr ""
+
+#: src/Core/Frontend/ConfigController.php:64
+msgid "Config version, for cache busting."
+msgstr ""
+
+#: src/Core/Frontend/ConfigController.php:69
+msgid "Locale of the page the widget runs on."
+msgstr ""
+
+#: src/Core/Frontend/Consent.php:32
+msgid "Privacy policy"
+msgstr ""
+
+#: src/Core/Frontend/Consent.php:46
+msgid "I agree to my details being stored and used to reply to my enquiry."
+msgstr ""
+
+#: src/Core/Frontend/Display.php:70
+#: src/Presets/business.php:88
+msgid "How can we help?"
+msgstr ""
+
+#: src/Core/Frontend/FormsController.php:89
+msgid "This form is no longer available."
+msgstr ""
+
+#: src/Core/Frontend/FormsController.php:102
+#: src/Core/Frontend/WidgetConfig.php:392
+msgid "Please tick the box to agree before sending."
+msgstr ""
+
+#: src/Core/Frontend/FormsController.php:108
+msgid "Please check the highlighted fields."
+msgstr ""
+
+#: src/Core/Frontend/FormsController.php:167
+msgid "We could not save your details. Please try again later."
+msgstr ""
+
+#: src/Core/Frontend/FormsController.php:206
+#: src/Core/Frontend/WidgetConfig.php:385
+msgid "Thank you. We have received your details and will be in touch soon."
+msgstr ""
+
+#: src/Core/Frontend/SearchController.php:60
+msgid "Question or keywords."
+msgstr ""
+
+#: src/Core/Frontend/SearchController.php:66
+msgid "Comma-separated post types to search (no FAQs). Only indexed types are used."
+msgstr ""
+
+#. translators: 1: Minimum length, 2: Maximum length.
+#: src/Core/Frontend/SearchController.php:89
+#, php-format
+msgid "The question must be between %1$d and %2$d characters long."
+msgstr ""
+
+#: src/Core/Frontend/SearchController.php:111
+msgid "Too many questions in a short time. Please wait a moment and try again."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:95
+msgid "AI assistant. General information only."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:361
+msgid "Assistant"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:362
+#: assets-src/admin/screens/actions.jsx:293
+msgid "Close"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:363
+msgid "Close menu"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:364
+#: assets-src/admin/screens/setup.jsx:88
+msgid "Back"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:365
+msgid "Home"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:366
+#: assets-src/admin/app.jsx:69
+#: assets-src/admin/lib/transfer.js:28
+msgid "Offers"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:367
+#: assets-src/admin/app.jsx:49
+#: assets-src/admin/lib/transfer.js:24
+#: assets-src/admin/screens/setup.jsx:1290
+msgid "Quick actions"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:368
+msgid "Ask a question"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:369
+msgid "Get an answer straight away"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:370
+#: src/Core/Frontend/WidgetConfig.php:382
+#: src/Presets/portfolio.php:65
+msgid "Send"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:371
+msgid "Your message"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:372
+msgid "Type your message…"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:373
+msgid "How can we help you today?"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:374
+msgid "Find out more"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:375
+msgid "Good morning"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:376
+msgid "Good afternoon"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:377
+msgid "Good evening"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:378
+msgid "Back to menu"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:379
+msgid "We are open now"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:380
+msgid "We are closed right now"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:381
+#: assets-src/admin/screens/actions.jsx:84
+msgid "required"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:383
+msgid "Sending…"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:384
+#: src/Data/Privacy.php:145
+msgid "Sent"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:386
+#: src/Engine/Forms.php:82
+msgid "This field is required."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:387
+#: src/Engine/Forms.php:120
+#: assets-src/admin/screens/integrations.jsx:59
+msgid "Enter an email address like name@example.com."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:388
+#: src/Engine/Forms.php:123
+msgid "Enter a valid phone number."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:389
+#: src/Engine/Forms.php:127
+msgid "Enter a valid date."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:390
+#: src/Engine/Forms.php:130
+msgid "Choose one of the options."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:391
+msgid "This is too long."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:393
+#: assets-src/admin/lib/api.js:55
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:394
+msgid "We could not send your details. Please check your connection and try again."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:395
+#: src/Core/Security/Gate.php:95
+msgid "Too many attempts. Please wait a few minutes and try again."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:396
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:397
+#: assets-src/admin/screens/actions.jsx:126
+#: assets-src/admin/screens/actions.jsx:481
+#: assets-src/admin/screens/ai.jsx:179
+#: assets-src/admin/screens/ai.jsx:216
+#: assets-src/admin/screens/flows.jsx:686
+#: assets-src/admin/screens/page-actions.jsx:322
+#: assets-src/admin/screens/setup.jsx:874
+#: assets-src/admin/screens/setup.jsx:899
+#: assets-src/admin/screens/tools.jsx:662
+msgid "Choose…"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:398
+msgid "What would you like to know?"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:401
+msgid "Read more on our site"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:402
+msgid "You have asked a lot of questions in a short time. Please wait a moment and try again."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:403
+msgid "Sorry, I couldn’t search just now. Please check your connection and try again."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:404
+#: assets-src/admin/app.jsx:77
+#: assets-src/admin/lib/transfer.js:30
+msgid "AI"
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:405
+msgid "You have sent a lot of messages in a short time. Please wait a moment and try again."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:406
+msgid "Sorry, I couldn’t answer just now. Please check your connection and try again."
+msgstr ""
+
+#: src/Core/Frontend/WidgetConfig.php:407
+msgid "Powered by DevRivo"
+msgstr ""
+
+#: src/Core/Presets/PresetApplier.php:63
+#: src/Core/Presets/PresetsController.php:189
+msgid "Preset not found."
+msgstr ""
+
+#: src/Core/Presets/PresetApplier.php:71
+msgid "Mode must be \"replace\" or \"merge\"."
+msgstr ""
+
+#: src/Core/Presets/PresetApplier.php:191
+msgid "There is nothing to undo."
+msgstr ""
+
+#. translators: 1: Preset key or file path, 2: Reason.
+#: src/Core/Presets/PresetRepository.php:111
+#, php-format
+msgid "DevRivo Chatbot skipped the invalid preset \"%1$s\": %2$s"
+msgstr ""
+
+#: src/Core/Presets/PresetRepository.php:178
+msgid "Not a readable preset file or array."
+msgstr ""
+
+#: src/Core/Presets/PresetRepository.php:183
+msgid "The id is invalid or reserved."
+msgstr ""
+
+#: src/Core/Presets/PresetRepository.php:187
+msgid "Title must be a non-empty string."
+msgstr ""
+
+#: src/Core/Presets/PresetRepository.php:191
+msgid "Description must be a string."
+msgstr ""
+
+#: src/Core/Presets/PresetRepository.php:195
+msgid "Version must be an integer of 1 or more."
+msgstr ""
+
+#: src/Core/Presets/PresetRepository.php:199
+msgid "Settings must be an object."
+msgstr ""
+
+#. translators: %s: Settings section name.
+#: src/Core/Presets/PresetRepository.php:206
+#, php-format
+msgid "Section \"%s\" is not allowed in presets."
+msgstr ""
+
+#. translators: 1: Settings section name, 2: Comma-separated setting keys.
+#: src/Core/Presets/PresetRepository.php:213
+#, php-format
+msgid "Presets may not set site-specific settings: %1$s.%2$s."
+msgstr ""
+
+#: src/Core/Presets/PresetsController.php:112
+msgid "How to apply the preset: replace sections, or only fill sections that still have their defaults."
+msgstr ""
+
+#. translators: 1: Required WordPress version. 2: Current WordPress version.
+#: src/Core/Requirements.php:113
+#, php-format
+msgid "DevRivo Chatbot requires WordPress %1$s or newer. This site runs WordPress %2$s, so the plugin stays inactive until WordPress is updated."
+msgstr ""
+
+#: src/Core/Requirements.php:117
+msgid "DevRivo Chatbot cannot run on this site because a requirement is not met."
+msgstr ""
+
+#: src/Core/Security/Gate.php:45
+msgid "The request is too large."
+msgstr ""
+
+#: src/Core/Security/Gate.php:53
+msgid "Requests must come from this website."
+msgstr ""
+
+#: src/Core/Security/SessionToken.php:94
+msgid "Please take a moment before sending."
+msgstr ""
+
+#: src/Core/Security/SessionToken.php:142
+msgid "Your session has expired. Please try again."
+msgstr ""
+
+#. translators: %s: Settings section name.
+#: src/Core/Settings/Settings.php:169
+#: src/Core/Settings/Settings.php:227
+#, php-format
+msgid "Unknown settings section: %s."
+msgstr ""
+
+#: src/Core/Settings/Settings.php:177
+msgid "Each settings section must be a JSON object or list."
+msgstr ""
+
+#: src/Core/Settings/SettingsController.php:64
+msgid "Section to reset. Omit to reset everything."
+msgstr ""
+
+#: src/Core/Settings/SettingsController.php:128
+msgid "Send a JSON object with one or more settings sections."
+msgstr ""
+
+#: src/Data/LeadsController.php:237
+msgid "Lead not found."
+msgstr ""
+
+#: src/Data/Privacy.php:81
+msgid "This website uses DevRivo Chatbot, an assistant that helps visitors find information and get in touch."
+msgstr ""
+
+#: src/Data/Privacy.php:82
+msgid "When you ask the assistant a question, it searches this website's own pages and FAQs for an answer. Your questions are not stored or logged by the assistant."
+msgstr ""
+
+#: src/Data/Privacy.php:83
+msgid "If AI answers are turned on, your chat message, up to 8 recent messages from the same conversation, matching excerpts of this website's published content, and the title and address of the page you are on are sent to our AI service provider through WordPress to write a reply. Contact details you enter in forms are never sent to the AI provider. The assistant does not store your messages or its replies; the conversation is kept only in your browser until you leave the page."
+msgstr ""
+
+#: src/Data/Privacy.php:84
+msgid "When you send an enquiry through the assistant, we collect the details you enter in the form (for example your name, email address, phone number and message), the page you were on, and a record of the consent you gave. We use these details only to reply to your enquiry."
+msgstr ""
+
+#: src/Data/Privacy.php:85
+msgid "Your enquiry is stored in this website's database and sent by email to our team. Your IP address is not stored with your enquiry."
+msgstr ""
+
+#. translators: %d: Number of days.
+#: src/Data/Privacy.php:88
+#, php-format
+msgid "Enquiries are deleted automatically after %d day."
+msgid_plural "Enquiries are deleted automatically after %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Data/Privacy.php:91
+msgid "You can ask us for a copy of the personal data we hold about you, or ask us to delete it, using the contact details on this website."
+msgstr ""
+
+#: src/Data/Privacy.php:105
+#: src/Data/Privacy.php:120
+msgid "DevRivo Chatbot enquiries"
+msgstr ""
+
+#: src/Data/Privacy.php:141
+#: assets-src/admin/screens/actions.jsx:48
+#: assets-src/admin/screens/actions.jsx:61
+#: assets-src/admin/screens/forms.jsx:129
+#: assets-src/admin/screens/inbox.jsx:130
+#: assets-src/admin/screens/inbox.jsx:316
+#: assets-src/admin/screens/inbox.jsx:371
+msgid "Form"
+msgstr ""
+
+#: src/Data/Privacy.php:156
+#: assets-src/admin/screens/inbox.jsx:141
+msgid "Page"
+msgstr ""
+
+#: src/Data/Privacy.php:160
+#: assets-src/admin/screens/inbox.jsx:157
+msgid "Consent"
+msgstr ""
+
+#: src/Data/Privacy.php:166
+msgid "Chatbot enquiries"
+msgstr ""
+
+#: src/Engine/ConfigValidator.php:102
+msgid "Set a monthly token limit above 0 to turn on AI."
+msgstr ""
+
+#: src/Engine/ConfigValidator.php:106
+msgid "Choose an AI provider to turn on AI."
+msgstr ""
+
+#: src/Engine/ConfigValidator.php:112
+msgid "The model list for this AI provider could not be loaded. Check that the provider plugin is active and connected in Settings → Connectors, then try again."
+msgstr ""
+
+#: src/Engine/ConfigValidator.php:114
+msgid "Choose a model from the provider's list."
+msgstr ""
+
+#. translators: %s: FAQ ID.
+#: src/Engine/ConfigValidator.php:134
+#, php-format
+msgid "Two FAQs use the ID \"%s\". Each ID must be unique."
+msgstr ""
+
+#. translators: %s: Rule ID.
+#: src/Engine/ConfigValidator.php:162
+#, php-format
+msgid "Two page rules use the ID \"%s\". Each ID must be unique."
+msgstr ""
+
+#: src/Engine/ConfigValidator.php:167
+msgid "Choose at least one page or enter a path for this rule."
+msgstr ""
+
+#. translators: %s: Action ID.
+#: src/Engine/ConfigValidator.php:173
+#: src/Engine/ConfigValidator.php:194
+#: src/Engine/ConfigValidator.php:317
+#, php-format
+msgid "The quick action \"%s\" does not exist."
+msgstr ""
+
+#. translators: %s: Action ID.
+#: src/Engine/ConfigValidator.php:219
+#, php-format
+msgid "Two quick actions use the ID \"%s\". Each ID must be unique."
+msgstr ""
+
+#. translators: %s: Flow ID.
+#: src/Engine/ConfigValidator.php:239
+#, php-format
+msgid "The flow \"%s\" does not exist."
+msgstr ""
+
+#. translators: %s: Form ID.
+#: src/Engine/ConfigValidator.php:245
+#, php-format
+msgid "The form \"%s\" does not exist."
+msgstr ""
+
+#. translators: %s: Field ID.
+#: src/Engine/ConfigValidator.php:272
+#, php-format
+msgid "The field ID \"%s\" is reserved. Please choose another."
+msgstr ""
+
+#. translators: %s: Field ID.
+#: src/Engine/ConfigValidator.php:275
+#, php-format
+msgid "Two fields use the ID \"%s\". Each ID must be unique."
+msgstr ""
+
+#: src/Engine/ConfigValidator.php:281
+msgid "A dropdown needs at least one option."
+msgstr ""
+
+#: src/Engine/ConfigValidator.php:283
+msgid "Only dropdown fields can have options."
+msgstr ""
+
+#. translators: %s: Flow step ID.
+#: src/Engine/ConfigValidator.php:311
+#: src/Engine/ConfigValidator.php:324
+#, php-format
+msgid "The step \"%s\" does not exist in this flow."
+msgstr ""
+
+#: src/Engine/ConfigValidator.php:341
+msgid "Each choice needs a next step or a quick action."
+msgstr ""
+
+#. translators: %s: Timezone ID.
+#: src/Engine/ConfigValidator.php:369
+#, php-format
+msgid "\"%s\" is not a valid timezone."
+msgstr ""
+
+#: src/Engine/ConfigValidator.php:375
+#: assets-src/admin/screens/behaviour.jsx:108
+#: assets-src/admin/screens/setup.jsx:424
+#: assets-src/admin/screens/setup.jsx:635
+msgid "The opening time must be before the closing time."
+msgstr ""
+
+#: src/Engine/Forms.php:76
+msgid "This value is not valid."
+msgstr ""
+
+#. translators: %d: Maximum number of characters.
+#: src/Engine/Forms.php:115
+#, php-format
+msgid "Please use %d character or fewer."
+msgid_plural "Please use %d characters or fewer."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: Site name, 2: Form title.
+#: src/Integrations/Email.php:48
+#, php-format
+msgid "[%1$s] New enquiry: %2$s"
+msgstr ""
+
+#. translators: %s: Page URL.
+#: src/Integrations/Email.php:60
+#, php-format
+msgid "Page: %s"
+msgstr ""
+
+#. translators: %s: Date and time.
+#: src/Integrations/Email.php:62
+#: src/Integrations/Email.php:104
+#, php-format
+msgid "Time: %s"
+msgstr ""
+
+#. translators: %s: Site name.
+#: src/Integrations/Email.php:95
+#, php-format
+msgid "[%s] Test email from DevRivo Chatbot"
+msgstr ""
+
+#: src/Integrations/Email.php:100
+msgid "This is a test email from DevRivo Chatbot."
+msgstr ""
+
+#: src/Integrations/Email.php:101
+msgid "New enquiries from your chat widget will be sent to this address."
+msgstr ""
+
+#: src/Integrations/IntegrationsController.php:89
+msgid "You have sent several test emails in a short time. Please wait a few minutes and try again."
+msgstr ""
+
+#: src/Integrations/IntegrationsController.php:102
+msgid "WordPress could not send the email. Check your site's email setup, for example with an SMTP plugin."
+msgstr ""
+
+#: src/Presets/agency.php:18
+msgid "Agency"
+msgstr ""
+
+#: src/Presets/agency.php:19
+msgid "For creative and digital agencies: services, estimates, case studies and discovery calls."
+msgstr ""
+
+#: src/Presets/agency.php:22
+msgid "Hi there! Planning a project? I can walk you through our services, show our work or help you get an estimate."
+msgstr ""
+
+#: src/Presets/agency.php:28
+#: src/Presets/business.php:28
+msgid "Our services"
+msgstr ""
+
+#: src/Presets/agency.php:35
+#: src/Presets/agency.php:64
+msgid "Get an estimate"
+msgstr ""
+
+#: src/Presets/agency.php:42
+msgid "See case studies"
+msgstr ""
+
+#: src/Presets/agency.php:49
+msgid "Book a discovery call"
+msgstr ""
+
+#: src/Presets/agency.php:56
+#: src/Presets/agency.php:108
+msgid "Send a project brief"
+msgstr ""
+
+#: src/Presets/agency.php:65
+msgid "Request an estimate"
+msgstr ""
+
+#: src/Presets/agency.php:66
+msgid "Thanks. We will review your project and send you an estimate."
+msgstr ""
+
+#: src/Presets/agency.php:71
+#: src/Presets/agency.php:115
+#: src/Presets/business.php:71
+#: src/Presets/business.php:102
+#: src/Presets/portfolio.php:71
+msgid "Your name"
+msgstr ""
+
+#: src/Presets/agency.php:77
+#: src/Presets/agency.php:121
+#: src/Presets/business.php:77
+#: src/Presets/business.php:108
+#: src/Presets/portfolio.php:77
+#: assets-src/admin/screens/actions.jsx:46
+#: assets-src/admin/screens/forms.jsx:49
+#: assets-src/admin/screens/forms.jsx:99
+#: assets-src/admin/screens/inbox.jsx:368
+msgid "Email"
+msgstr ""
+
+#: src/Presets/agency.php:83
+#: src/Presets/agency.php:127
+msgid "Company (optional)"
+msgstr ""
+
+#: src/Presets/agency.php:88
+msgid "What do you need?"
+msgstr ""
+
+#: src/Presets/agency.php:91
+msgid "A new website"
+msgstr ""
+
+#: src/Presets/agency.php:92
+msgid "A website redesign"
+msgstr ""
+
+#: src/Presets/agency.php:93
+msgid "Branding"
+msgstr ""
+
+#: src/Presets/agency.php:94
+msgid "Digital marketing"
+msgstr ""
+
+#. translators: Quick reply, keep under 60 characters.
+#: src/Presets/agency.php:95
+#: src/Presets/business.php:120
+#: src/Presets/healthcare.php:115
+msgid "Something else"
+msgstr ""
+
+#: src/Presets/agency.php:101
+msgid "Tell us about your project"
+msgstr ""
+
+#: src/Presets/agency.php:109
+msgid "Send brief"
+msgstr ""
+
+#: src/Presets/agency.php:110
+msgid "Thanks for your brief. We will be in touch to talk it through."
+msgstr ""
+
+#: src/Presets/agency.php:132
+msgid "Your brief"
+msgstr ""
+
+#: src/Presets/agency.php:139
+msgid "Ideal launch date (optional)"
+msgstr ""
+
+#: src/Presets/agency.php:148
+msgid "How do I get an estimate for my project?"
+msgstr ""
+
+#: src/Presets/agency.php:149
+msgid "Choose \"Get an estimate\" in the menu and tell us about your project. We will get back to you."
+msgstr ""
+
+#: src/Presets/agency.php:153
+msgid "Can I send you a project brief?"
+msgstr ""
+
+#: src/Presets/agency.php:154
+msgid "Yes. Choose \"Send a project brief\" in the menu and share the details. We will review it and get back to you."
+msgstr ""
+
+#: src/Presets/agency.php:158
+#: src/Presets/business.php:147
+msgid "What services do you offer?"
+msgstr ""
+
+#: src/Presets/agency.php:159
+#: src/Presets/business.php:148
+msgid "Our services are described on this website. Ask me about a service and I will point you to the right page."
+msgstr ""
+
+#: src/Presets/agency.php:164
+msgid "You are a friendly assistant for a creative and digital agency. Keep answers short, warm and in plain English. Answer only from the site content you are given. Do not quote prices or timelines unless the site states them; instead, offer the estimate form or a discovery call."
+msgstr ""
+
+#: src/Presets/business.php:18
+#: assets-src/admin/screens/setup.jsx:1288
+msgid "Business"
+msgstr ""
+
+#: src/Presets/business.php:19
+msgid "For company and service websites: services, contact, careers and support."
+msgstr ""
+
+#: src/Presets/business.php:22
+msgid "Hi there! I can tell you about our services, help you get in touch or point you to the right page."
+msgstr ""
+
+#: src/Presets/business.php:35
+#: src/Presets/business.php:64
+msgid "Contact us"
+msgstr ""
+
+#: src/Presets/business.php:42
+msgid "Careers"
+msgstr ""
+
+#: src/Presets/business.php:49
+msgid "Office locations"
+msgstr ""
+
+#: src/Presets/business.php:52
+msgid "Where are your offices, and when are they open?"
+msgstr ""
+
+#: src/Presets/business.php:56
+#: src/Presets/business.php:95
+msgid "Get support"
+msgstr ""
+
+#: src/Presets/business.php:65
+msgid "Send message"
+msgstr ""
+
+#: src/Presets/business.php:66
+msgid "Thanks for getting in touch. We will reply as soon as we can."
+msgstr ""
+
+#: src/Presets/business.php:83
+msgid "Phone (optional)"
+msgstr ""
+
+#: src/Presets/business.php:96
+msgid "Send request"
+msgstr ""
+
+#: src/Presets/business.php:97
+msgid "Thanks. Our team will look into this and get back to you."
+msgstr ""
+
+#: src/Presets/business.php:114
+msgid "What is it about?"
+msgstr ""
+
+#: src/Presets/business.php:117
+msgid "An order or booking"
+msgstr ""
+
+#: src/Presets/business.php:118
+msgid "A technical problem"
+msgstr ""
+
+#: src/Presets/business.php:119
+msgid "Billing"
+msgstr ""
+
+#: src/Presets/business.php:126
+msgid "Tell us what happened"
+msgstr ""
+
+#: src/Presets/business.php:137
+msgid "How can I get in touch?"
+msgstr ""
+
+#: src/Presets/business.php:138
+msgid "Choose \"Contact us\" in the menu and send us your details. Our team will get back to you."
+msgstr ""
+
+#: src/Presets/business.php:142
+msgid "I need help with something. What should I do?"
+msgstr ""
+
+#: src/Presets/business.php:143
+msgid "Choose \"Get support\" in the menu and tell us what you need help with. Our team will get back to you."
+msgstr ""
+
+#: src/Presets/business.php:153
+msgid "You are a friendly assistant for this business. Keep answers short, warm and in plain English. Answer only from the site content you are given. If you are not sure, say so and offer the contact form instead of guessing. Never make up prices, dates or promises."
+msgstr ""
+
+#: src/Presets/healthcare.php:19
+msgid "Healthcare"
+msgstr ""
+
+#: src/Presets/healthcare.php:20
+msgid "For clinics and practices: treatments, consultations and appointment changes."
+msgstr ""
+
+#: src/Presets/healthcare.php:23
+msgid "Hello! I can help you learn about our treatments or manage an appointment. In an emergency, please contact your local emergency services."
+msgstr ""
+
+#: src/Presets/healthcare.php:29
+#: src/Presets/healthcare.php:96
+msgid "Enquire about a treatment"
+msgstr ""
+
+#: src/Presets/healthcare.php:36
+msgid "Book a consultation"
+msgstr ""
+
+#: src/Presets/healthcare.php:46
+msgid "Reschedule an appointment"
+msgstr ""
+
+#: src/Presets/healthcare.php:53
+msgid "Cancel an appointment"
+msgstr ""
+
+#: src/Presets/healthcare.php:60
+#: src/Presets/healthcare.php:138
+msgid "I need urgent help"
+msgstr ""
+
+#: src/Presets/healthcare.php:68
+msgid "Call the practice"
+msgstr ""
+
+#: src/Presets/healthcare.php:76
+msgid "Message us on WhatsApp"
+msgstr ""
+
+#: src/Presets/healthcare.php:81
+msgid "Hi, I need some urgent help, please."
+msgstr ""
+
+#: src/Presets/healthcare.php:87
+#: src/Presets/healthcare.php:193
+msgid "Request a callback"
+msgstr ""
+
+#: src/Presets/healthcare.php:101
+msgid "Happy to help. What is your enquiry about?"
+msgstr ""
+
+#. translators: Quick reply, keep under 60 characters.
+#: src/Presets/healthcare.php:105
+msgid "A new treatment"
+msgstr ""
+
+#. translators: Quick reply, keep under 60 characters.
+#: src/Presets/healthcare.php:110
+msgid "A check-up or hygiene visit"
+msgstr ""
+
+#: src/Presets/healthcare.php:122
+msgid "The best first step is a consultation, where you can talk through your options with no obligation. Book a time that suits you, or give us a call."
+msgstr ""
+
+#: src/Presets/healthcare.php:127
+msgid "We would be glad to see you. Book a time online, or call us and the team will find a slot."
+msgstr ""
+
+#: src/Presets/healthcare.php:132
+msgid "No problem. The team can help with most questions over the phone, or you can book a consultation to talk it through."
+msgstr ""
+
+#: src/Presets/healthcare.php:143
+msgid "I am sorry you are dealing with this. Which best describes what is happening?"
+msgstr ""
+
+#. translators: Quick reply, keep under 60 characters.
+#: src/Presets/healthcare.php:147
+msgid "Trouble breathing or swallowing, or heavy bleeding"
+msgstr ""
+
+#. translators: Quick reply, keep under 60 characters.
+#: src/Presets/healthcare.php:153
+msgid "Severe toothache or facial swelling"
+msgstr ""
+
+#. translators: Quick reply, keep under 60 characters.
+#: src/Presets/healthcare.php:158
+msgid "A broken or knocked-out tooth"
+msgstr ""
+
+#. translators: Quick reply, keep under 60 characters.
+#: src/Presets/healthcare.php:163
+msgid "A lost filling, crown or other problem"
+msgstr ""
+
+#: src/Presets/healthcare.php:170
+msgid "Please contact your local emergency services immediately. Swelling that affects breathing or swallowing, or bleeding that will not stop, needs urgent medical attention."
+msgstr ""
+
+#: src/Presets/healthcare.php:180
+msgid "Please call the practice now so the team can find you the earliest possible appointment."
+msgstr ""
+
+#: src/Presets/healthcare.php:185
+msgid "The practice may be closed right now. For urgent advice, please contact your local out-of-hours service. You can also message us on WhatsApp and the team will reply as soon as they can."
+msgstr ""
+
+#: src/Presets/healthcare.php:194
+msgid "Request my callback"
+msgstr ""
+
+#: src/Presets/healthcare.php:195
+msgid "Thanks. The team will call you back as soon as they can."
+msgstr ""
+
+#: src/Presets/healthcare.php:200
+#: src/Presets/healthcare.php:230
+#: src/Presets/healthcare.php:267
+msgid "Full name"
+msgstr ""
+
+#: src/Presets/healthcare.php:206
+#: src/Presets/healthcare.php:236
+#: src/Presets/healthcare.php:273
+#: assets-src/admin/screens/forms.jsx:50
+msgid "Phone"
+msgstr ""
+
+#: src/Presets/healthcare.php:212
+msgid "When should we call?"
+msgstr ""
+
+#: src/Presets/healthcare.php:215
+msgid "Morning"
+msgstr ""
+
+#: src/Presets/healthcare.php:216
+msgid "Afternoon"
+msgstr ""
+
+#: src/Presets/healthcare.php:217
+msgid "Evening"
+msgstr ""
+
+#: src/Presets/healthcare.php:223
+msgid "Reschedule request"
+msgstr ""
+
+#: src/Presets/healthcare.php:224
+msgid "Send reschedule request"
+msgstr ""
+
+#: src/Presets/healthcare.php:225
+msgid "Thanks. We have passed your request to the team, who will contact you to confirm a new time. Your current appointment stays booked until then."
+msgstr ""
+
+#: src/Presets/healthcare.php:242
+msgid "Email (optional)"
+msgstr ""
+
+#: src/Presets/healthcare.php:247
+msgid "Current appointment date"
+msgstr ""
+
+#: src/Presets/healthcare.php:253
+msgid "Preferred new day or time"
+msgstr ""
+
+#: src/Presets/healthcare.php:255
+msgid "For example, any weekday afternoon"
+msgstr ""
+
+#: src/Presets/healthcare.php:260
+msgid "Cancellation request"
+msgstr ""
+
+#: src/Presets/healthcare.php:261
+msgid "Send cancellation request"
+msgstr ""
+
+#: src/Presets/healthcare.php:262
+msgid "Thanks. Your cancellation request has been sent, and the team will confirm it with you."
+msgstr ""
+
+#: src/Presets/healthcare.php:279
+msgid "Appointment date"
+msgstr ""
+
+#: src/Presets/healthcare.php:285
+msgid "Reason (optional)"
+msgstr ""
+
+#: src/Presets/healthcare.php:287
+msgid "Prefer not to say"
+msgstr ""
+
+#: src/Presets/healthcare.php:288
+msgid "Unwell"
+msgstr ""
+
+#: src/Presets/healthcare.php:289
+msgid "Schedule conflict"
+msgstr ""
+
+#: src/Presets/healthcare.php:290
+msgid "No longer needed"
+msgstr ""
+
+#: src/Presets/healthcare.php:291
+msgid "Other"
+msgstr ""
+
+#: src/Presets/healthcare.php:301
+msgid "What should I do in an emergency?"
+msgstr ""
+
+#: src/Presets/healthcare.php:302
+msgid "If you need urgent medical help, contact your local emergency services straight away. This chat cannot help in an emergency."
+msgstr ""
+
+#: src/Presets/healthcare.php:306
+msgid "Can I get medical advice in this chat?"
+msgstr ""
+
+#: src/Presets/healthcare.php:307
+msgid "No. This chat can help you find information on our website and get in touch with the practice, but it cannot give medical advice."
+msgstr ""
+
+#: src/Presets/healthcare.php:311
+msgid "How do I change my appointment?"
+msgstr ""
+
+#: src/Presets/healthcare.php:312
+msgid "Choose \"Reschedule an appointment\" in the menu and send us your details. The practice will contact you to arrange a new time."
+msgstr ""
+
+#: src/Presets/healthcare.php:316
+msgid "How do I cancel my appointment?"
+msgstr ""
+
+#: src/Presets/healthcare.php:317
+msgid "Choose \"Cancel an appointment\" in the menu and send us your details. Please let us know as early as you can."
+msgstr ""
+
+#: src/Presets/healthcare.php:322
+msgid "You are a friendly assistant for a healthcare practice. Keep answers short, warm and in plain English. Give general information only, taken from the site content you are given. Never diagnose, and never give medical or clinical advice, even if asked directly. If someone describes an emergency, tell them to contact their local emergency services immediately. For any question about symptoms, treatment choices or their own health, suggest booking a consultation."
+msgstr ""
+
+#: src/Presets/portfolio.php:18
+msgid "Portfolio / Blog"
+msgstr ""
+
+#: src/Presets/portfolio.php:19
+msgid "For freelancers, creators and writers: work, articles, hiring and newsletter."
+msgstr ""
+
+#: src/Presets/portfolio.php:22
+msgid "Hi! Have a look around. I can show you my work, find an article or help you get in touch."
+msgstr ""
+
+#: src/Presets/portfolio.php:28
+msgid "Explore my work"
+msgstr ""
+
+#: src/Presets/portfolio.php:35
+msgid "Find an article"
+msgstr ""
+
+#: src/Presets/portfolio.php:42
+msgid "Hire me"
+msgstr ""
+
+#: src/Presets/portfolio.php:49
+msgid "Join the newsletter"
+msgstr ""
+
+#: src/Presets/portfolio.php:56
+msgid "About me"
+msgstr ""
+
+#: src/Presets/portfolio.php:64
+msgid "Work with me"
+msgstr ""
+
+#: src/Presets/portfolio.php:66
+msgid "Thanks for reaching out. I will get back to you soon."
+msgstr ""
+
+#: src/Presets/portfolio.php:83
+msgid "Tell me about your project"
+msgstr ""
+
+#: src/Presets/portfolio.php:90
+msgid "When would you like to start? (optional)"
+msgstr ""
+
+#: src/Presets/portfolio.php:99
+msgid "How can I work with you?"
+msgstr ""
+
+#: src/Presets/portfolio.php:100
+msgid "Choose \"Hire me\" in the menu and tell me about your project. I will get back to you."
+msgstr ""
+
+#: src/Presets/portfolio.php:104
+msgid "Where can I find your articles?"
+msgstr ""
+
+#: src/Presets/portfolio.php:105
+msgid "Choose \"Find an article\" in the menu and type a topic. I will show you matching articles."
+msgstr ""
+
+#: src/Presets/portfolio.php:109
+msgid "Where can I see your work?"
+msgstr ""
+
+#: src/Presets/portfolio.php:110
+msgid "My work is shown on this website. Ask me about a project or topic and I will point you to the right page."
+msgstr ""
+
+#: src/Presets/portfolio.php:115
+msgid "You are a friendly assistant for a personal portfolio and blog. Keep answers short, warm and in plain English, and speak about the site owner in the first person (\"my work\", \"I write about\"). Answer only from the site content you are given and link to the most relevant article or project. If you are not sure, say so and offer the hire form instead of guessing."
+msgstr ""
+
+#: assets-src/admin/app.jsx:29
+msgid "Dashboard"
+msgstr ""
+
+#: assets-src/admin/app.jsx:34
+#: assets-src/admin/lib/transfer.js:22
+msgid "Appearance"
+msgstr ""
+
+#: assets-src/admin/app.jsx:39
+msgid "Display rules"
+msgstr ""
+
+#: assets-src/admin/app.jsx:44
+msgid "Behaviour"
+msgstr ""
+
+#: assets-src/admin/app.jsx:54
+#: assets-src/admin/lib/transfer.js:25
+msgid "Page-specific actions"
+msgstr ""
+
+#: assets-src/admin/app.jsx:59
+#: assets-src/admin/lib/transfer.js:26
+msgid "Guided conversations"
+msgstr ""
+
+#: assets-src/admin/app.jsx:64
+#: assets-src/admin/lib/transfer.js:27
+msgid "Forms"
+msgstr ""
+
+#: assets-src/admin/app.jsx:74
+msgid "Knowledge"
+msgstr ""
+
+#: assets-src/admin/app.jsx:80
+#: assets-src/admin/lib/transfer.js:31
+msgid "Integrations"
+msgstr ""
+
+#: assets-src/admin/app.jsx:85
+#: assets-src/admin/lib/transfer.js:32
+msgid "Privacy"
+msgstr ""
+
+#: assets-src/admin/app.jsx:90
+msgid "Inbox"
+msgstr ""
+
+#: assets-src/admin/app.jsx:95
+msgid "Tools"
+msgstr ""
+
+#: assets-src/admin/app.jsx:101
+msgid "Setup"
+msgstr ""
+
+#: assets-src/admin/app.jsx:172
+#: assets-src/admin/screens/setup.jsx:1407
+msgid "You have unsaved changes. Leave this screen without saving?"
+msgstr ""
+
+#: assets-src/admin/app.jsx:190
+msgid "DevRivo Chatbot settings"
+msgstr ""
+
+#: assets-src/admin/components/common.jsx:26
+msgid "Settings saved."
+msgstr ""
+
+#: assets-src/admin/components/common.jsx:27
+msgid "Settings were not saved. Please check the highlighted fields."
+msgstr ""
+
+#: assets-src/admin/components/common.jsx:43
+msgid "Save changes"
+msgstr ""
+
+#: assets-src/admin/components/common.jsx:51
+msgid "Discard changes"
+msgstr ""
+
+#: assets-src/admin/components/common.jsx:55
+msgid "You have unsaved changes."
+msgstr ""
+
+#: assets-src/admin/components/common.jsx:132
+#: assets-src/admin/screens/privacy.jsx:163
+#: assets-src/admin/screens/tools.jsx:133
+msgid "Cancel"
+msgstr ""
+
+#: assets-src/admin/components/common.jsx:173
+#: assets-src/admin/screens/ai.jsx:123
+#: assets-src/admin/screens/dashboard.jsx:204
+#: assets-src/admin/screens/dashboard.jsx:243
+#: assets-src/admin/screens/knowledge.jsx:144
+#: assets-src/admin/screens/setup.jsx:287
+#: assets-src/admin/screens/setup.jsx:774
+#: assets-src/admin/screens/tools.jsx:70
+#: assets-src/admin/screens/tools.jsx:451
+msgid "Loading…"
+msgstr ""
+
+#: assets-src/admin/components/post-picker.jsx:22
+msgid "(no title)"
+msgstr ""
+
+#: assets-src/admin/components/post-picker.jsx:121
+msgid "Type at least two letters of a title and choose from the list."
+msgstr ""
+
+#: assets-src/admin/components/preview.jsx:102
+msgid "Preview only"
+msgstr ""
+
+#: assets-src/admin/components/preview.jsx:114
+msgid "The preview could not be loaded."
+msgstr ""
+
+#: assets-src/admin/components/preview.jsx:152
+msgid "Preview"
+msgstr ""
+
+#: assets-src/admin/components/preview.jsx:155
+msgid "Shows your unsaved changes. Buttons and forms do nothing here."
+msgstr ""
+
+#: assets-src/admin/components/preview.jsx:163
+msgid "Preview as page"
+msgstr ""
+
+#: assets-src/admin/components/preview.jsx:173
+msgid "Or a path"
+msgstr ""
+
+#. translators: %s: Site home path, e.g. "/".
+#: assets-src/admin/components/preview.jsx:176
+#, js-format
+msgid "Relative to your site home (%s), e.g. /services/implants/"
+msgstr ""
+
+#: assets-src/admin/components/preview.jsx:192
+msgid "Preview size"
+msgstr ""
+
+#: assets-src/admin/components/preview.jsx:200
+#: assets-src/admin/screens/display.jsx:118
+msgid "Desktop"
+msgstr ""
+
+#: assets-src/admin/components/preview.jsx:208
+#: assets-src/admin/screens/display.jsx:128
+msgid "Mobile"
+msgstr ""
+
+#: assets-src/admin/lib/transfer.js:21
+msgid "Display rules and launcher"
+msgstr ""
+
+#: assets-src/admin/lib/transfer.js:23
+msgid "Behaviour and opening hours"
+msgstr ""
+
+#: assets-src/admin/lib/transfer.js:29
+msgid "Knowledge and FAQs"
+msgstr ""
+
+#: assets-src/admin/lib/transfer.js:33
+msgid "Active preset name"
+msgstr ""
+
+#: assets-src/admin/lib/transfer.js:103
+msgid "This file is not valid JSON. Choose a file exported from DevRivo Chatbot."
+msgstr ""
+
+#: assets-src/admin/lib/transfer.js:119
+msgid "The file could not be read."
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:43
+msgid "Link"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:44
+msgid "Phone call"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:45
+msgid "WhatsApp"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:47
+msgid "Guided conversation"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:49
+msgid "Search the site"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:50
+msgid "Question (asks the assistant)"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:51
+msgid "Custom (developers)"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:54
+msgid "Link (https://…)"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:55
+msgid "Open in a new tab"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:56
+#: assets-src/admin/screens/setup.jsx:388
+msgid "Phone number"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:57
+msgid "Pre-filled message"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:58
+#: assets-src/admin/screens/integrations.jsx:148
+msgid "Email address"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:59
+msgid "Subject"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:60
+#: assets-src/admin/screens/flows.jsx:611
+msgid "Conversation"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:62
+msgid "Only search these post types"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:63
+msgid "Question sent to the assistant"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:64
+msgid "Hook name"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:195
+msgid "Quick actions appear in the menu and can be used by conversations. The first ones are shown first."
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:223
+msgid "Not available yet"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:227
+msgid "Incomplete: hidden from visitors"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:235
+msgid "Not in menu"
+msgstr ""
+
+#. translators: %s: Item name.
+#: assets-src/admin/screens/actions.jsx:247
+#: assets-src/admin/screens/flows.jsx:454
+#: assets-src/admin/screens/forms.jsx:242
+#: assets-src/admin/screens/offers.jsx:130
+#: assets-src/admin/screens/page-actions.jsx:108
+#: assets-src/admin/screens/page-actions.jsx:246
+#, js-format
+msgid "Move “%s” up"
+msgstr ""
+
+#. translators: %s: Item name.
+#: assets-src/admin/screens/actions.jsx:265
+#: assets-src/admin/screens/flows.jsx:478
+#: assets-src/admin/screens/forms.jsx:265
+#: assets-src/admin/screens/offers.jsx:153
+#: assets-src/admin/screens/page-actions.jsx:120
+#: assets-src/admin/screens/page-actions.jsx:269
+#, js-format
+msgid "Move “%s” down"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:297
+msgid "Edit"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:310
+#: assets-src/admin/screens/actions.jsx:539
+#: assets-src/admin/screens/flows.jsx:645
+#: assets-src/admin/screens/flows.jsx:812
+#: assets-src/admin/screens/forms.jsx:144
+#: assets-src/admin/screens/forms.jsx:607
+#: assets-src/admin/screens/inbox.jsx:288
+#: assets-src/admin/screens/knowledge.jsx:384
+#: assets-src/admin/screens/knowledge.jsx:437
+#: assets-src/admin/screens/offers.jsx:182
+#: assets-src/admin/screens/offers.jsx:320
+#: assets-src/admin/screens/page-actions.jsx:133
+#: assets-src/admin/screens/page-actions.jsx:534
+msgid "Delete"
+msgstr ""
+
+#. translators: %s: Item ID.
+#: assets-src/admin/screens/actions.jsx:333
+#: assets-src/admin/screens/flows.jsx:664
+#: assets-src/admin/screens/forms.jsx:158
+#: assets-src/admin/screens/forms.jsx:313
+#, js-format
+msgid "ID: %s"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:341
+#: assets-src/admin/screens/actions.jsx:493
+#: assets-src/admin/screens/forms.jsx:340
+#: assets-src/admin/screens/forms.jsx:534
+msgid "Label"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:360
+msgid "Mark as urgent (shown in red)"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:377
+msgid "Always show (pinned)"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:381
+msgid "Shown first in the menu on every page, also where a page-specific rule applies."
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:398
+msgid "Show in the menu"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:404
+msgid "Page questions usually have this off: add them to a rule under Page-specific actions instead."
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:408
+msgid "Turn off for actions used only inside conversations or on certain pages."
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:474
+msgid "Add a quick action"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:477
+#: assets-src/admin/screens/flows.jsx:229
+#: assets-src/admin/screens/flows.jsx:730
+#: assets-src/admin/screens/forms.jsx:325
+#: assets-src/admin/screens/forms.jsx:524
+msgid "Type"
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:510
+#: assets-src/admin/screens/flows.jsx:774
+#: assets-src/admin/screens/forms.jsx:584
+#: assets-src/admin/screens/integrations.jsx:168
+#: assets-src/admin/screens/offers.jsx:292
+#: assets-src/admin/screens/page-actions.jsx:514
+msgid "Add"
+msgstr ""
+
+#. translators: %d: Maximum number of quick actions.
+#: assets-src/admin/screens/actions.jsx:516
+#, js-format
+msgid "You can have up to %d quick actions."
+msgstr ""
+
+#: assets-src/admin/screens/actions.jsx:530
+msgid "Delete quick action?"
+msgstr ""
+
+#. translators: %s: Action label.
+#: assets-src/admin/screens/actions.jsx:533
+#, js-format
+msgid "“%s” will be removed when you save. If a conversation or a page rule still uses it, saving will tell you which one to change first."
+msgstr ""
+
+#. translators: 1: Tokens used, 2: Monthly limit, 3: Percent.
+#: assets-src/admin/screens/ai.jsx:42
+#, js-format
+msgid "%1$s of %2$s tokens used this month (%3$d%%)"
+msgstr ""
+
+#. translators: %s: Tokens used.
+#: assets-src/admin/screens/ai.jsx:52
+#, js-format
+msgid "%s tokens used this month"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:65
+msgid "Token usage"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:139
+#: assets-src/admin/screens/setup.jsx:795
+msgid "AI is not available on this site. WordPress AI features may be turned off by your host."
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:143
+msgid "No AI provider is connected yet. Install an AI provider plugin (Anthropic, Google or OpenAI), then add your key in Settings → Connectors."
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:151
+#: assets-src/admin/screens/setup.jsx:829
+msgid "Open Settings → Connectors"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:160
+msgid "Until then, the assistant answers from your pages and FAQs (Guided mode)."
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:176
+#: assets-src/admin/screens/setup.jsx:871
+msgid "AI provider"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:191
+msgid "Only providers connected in Settings → Connectors are listed."
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:196
+msgid "Manage connectors"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:212
+#: assets-src/admin/screens/setup.jsx:895
+msgid "Model"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:227
+#: assets-src/admin/screens/setup.jsx:910
+msgid "Smaller “flash” or “mini” models are cheaper and fast enough for website questions."
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:239
+#: assets-src/admin/screens/setup.jsx:921
+msgid "Monthly token limit"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:240
+msgid "AI stops for the rest of the month when this is reached, and the assistant uses Guided answers. 0 turns AI off."
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:261
+msgid "Extra instructions for the assistant"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:265
+msgid "Tone and focus, for example “Keep a warm, professional tone.” The built-in safety rules always apply."
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:277
+msgid "Disclaimer under the chat box"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:281
+msgid "Leave empty for “AI assistant. General information only.”"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:293
+msgid "Use AI to answer questions"
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:294
+msgid "Needs a provider, a model and a monthly limit. If AI fails, the assistant answers from your pages instead."
+msgstr ""
+
+#: assets-src/admin/screens/ai.jsx:304
+msgid "Each AI answer sends the visitor’s message, recent messages, matching excerpts of your published content, the page title and address, and these instructions to your provider. Form contact details are never sent."
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:86
+msgid "Choose an avatar"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:87
+msgid "Use this image"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:105
+#: assets-src/admin/screens/setup.jsx:980
+msgid "Main colour"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:106
+msgid "Used for the launcher, header and buttons. Text colour is picked automatically for contrast."
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:120
+#: assets-src/admin/screens/setup.jsx:1001
+msgid "Position"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:124
+#: assets-src/admin/screens/setup.jsx:1005
+msgid "Bottom right"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:128
+#: assets-src/admin/screens/setup.jsx:1009
+msgid "Bottom left"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:137
+#: assets-src/admin/screens/setup.jsx:990
+msgid "Launcher text"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:138
+#: assets-src/admin/screens/setup.jsx:991
+msgid "Leave empty for the default “How can we help?”."
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:150
+msgid "Colour scheme"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:154
+msgid "Match the visitor’s device"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:161
+msgid "Light"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:165
+msgid "Dark"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:174
+msgid "Corner roundness"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:185
+msgid "Brand name"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:186
+msgid "Shown in the panel header. Leave empty to show “Assistant”."
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:199
+msgid "Avatar"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:200
+msgid "A square image works best."
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:221
+msgid "Change image"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:222
+msgid "Choose image"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:231
+#: assets-src/admin/screens/behaviour.jsx:183
+#: assets-src/admin/screens/forms.jsx:303
+#: assets-src/admin/screens/integrations.jsx:135
+msgid "Remove"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:238
+msgid "Font"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:240
+msgid "Figtree comes with the plugin and loads from your own site."
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:246
+msgid "Figtree"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:250
+msgid "System"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:254
+msgid "Theme font"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:263
+msgid "Text size"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:267
+msgid "Small"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:271
+msgid "Default"
+msgstr ""
+
+#: assets-src/admin/screens/appearance.jsx:275
+msgid "Large"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:39
+#: assets-src/admin/screens/setup.jsx:680
+msgid "Monday"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:40
+#: assets-src/admin/screens/setup.jsx:681
+msgid "Tuesday"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:41
+#: assets-src/admin/screens/setup.jsx:682
+msgid "Wednesday"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:42
+#: assets-src/admin/screens/setup.jsx:683
+msgid "Thursday"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:43
+#: assets-src/admin/screens/setup.jsx:684
+msgid "Friday"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:44
+#: assets-src/admin/screens/setup.jsx:685
+msgid "Saturday"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:45
+#: assets-src/admin/screens/setup.jsx:686
+msgid "Sunday"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:67
+#: assets-src/admin/screens/setup.jsx:573
+msgid "Opening hours"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:69
+msgid "Timezone"
+msgstr ""
+
+#. translators: %s: Site timezone.
+#: assets-src/admin/screens/behaviour.jsx:75
+#, js-format
+msgid "Site timezone (%s)"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:102
+#: assets-src/admin/screens/inbox.jsx:33
+msgid "Closed"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:112
+msgid "Enter both times."
+msgstr ""
+
+#. translators: 1: Day, 2: Range number.
+#: assets-src/admin/screens/behaviour.jsx:127
+#, js-format
+msgid "%1$s opens (%2$d)"
+msgstr ""
+
+#. translators: 1: Day, 2: Range number.
+#: assets-src/admin/screens/behaviour.jsx:152
+#, js-format
+msgid "%1$s closes (%2$d)"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:196
+msgid "Add hours"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:206
+msgid "Copy to Tuesday–Friday"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:217
+msgid "Show “open now” / “closed” in the widget"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:257
+msgid "Greeting"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:258
+msgid "Leave empty to greet by time of day (“Good morning”)."
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:270
+msgid "Welcome message"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:279
+msgid "Open the quick actions automatically"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:283
+msgid "Only once per visitor; closing them is remembered."
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:293
+msgid "Delay before opening (milliseconds)"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:320
+msgid "Add UTM tags to quick-action links"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:324
+msgid "Lets your analytics see visits that came from the chat."
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:333
+msgid "When a search finds nothing, offer"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:339
+msgid "Nothing"
+msgstr ""
+
+#: assets-src/admin/screens/behaviour.jsx:360
+msgid "Please fix the opening hours first."
+msgstr ""
+
+#. translators: %d: Number of quick actions.
+#: assets-src/admin/screens/dashboard.jsx:40
+#, js-format
+msgid "%d quick action(s) are missing a phone number, link or email, so visitors don’t see them."
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:52
+msgid "No notification email is set, so enquiries go to the site admin email."
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:62
+msgid "Your site has no privacy policy page. Forms link to it next to the consent box."
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:72
+msgid "AI answers are off. The assistant answers from your pages and FAQs (Guided mode)."
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:125
+msgid "The chat widget is now on."
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:126
+msgid "The chat widget is now off."
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:150
+msgid "A few short steps: we look at your site, suggest settings and let you test a question before you turn the assistant on."
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:161
+msgid "Continue setup"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:162
+msgid "Start setup"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:169
+#: assets-src/admin/screens/setup.jsx:1301
+msgid "Chat widget"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:173
+msgid "Show the chat widget on my site"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:186
+msgid "New leads"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:193
+msgid "Open the inbox"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:200
+#: assets-src/admin/screens/setup.jsx:59
+msgid "AI answers"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:210
+#: assets-src/admin/screens/setup.jsx:1304
+msgid "On"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:211
+msgid "Off (Guided mode)"
+msgstr ""
+
+#. translators: 1: Tokens used, 2: Monthly limit.
+#: assets-src/admin/screens/dashboard.jsx:220
+#, js-format
+msgid "%1$s of %2$s tokens used this month"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:230
+msgid "AI settings"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:239
+msgid "Knowledge index"
+msgstr ""
+
+#. translators: 1: Number of pages, 2: Number of FAQs.
+#: assets-src/admin/screens/dashboard.jsx:249
+#: assets-src/admin/screens/knowledge.jsx:151
+#, js-format
+msgid "%1$d pages and posts, %2$d FAQs indexed."
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:257
+msgid "Re-indexing in the background…"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:268
+msgid "Setup checklist"
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:273
+msgid "All set. Nothing needs your attention."
+msgstr ""
+
+#: assets-src/admin/screens/dashboard.jsx:285
+msgid "Fix it"
+msgstr ""
+
+#: assets-src/admin/screens/display.jsx:53
+msgid "Show the widget on"
+msgstr ""
+
+#: assets-src/admin/screens/display.jsx:57
+msgid "All pages"
+msgstr ""
+
+#: assets-src/admin/screens/display.jsx:61
+msgid "Only the pages and post types below"
+msgstr ""
+
+#: assets-src/admin/screens/display.jsx:68
+msgid "All pages except those below"
+msgstr ""
+
+#: assets-src/admin/screens/display.jsx:82
+msgid "Pages and posts"
+msgstr ""
+
+#: assets-src/admin/screens/display.jsx:90
+msgid "Post types"
+msgstr ""
+
+#: assets-src/admin/screens/display.jsx:116
+msgid "Devices"
+msgstr ""
+
+#: assets-src/admin/screens/display.jsx:139
+msgid "With no device ticked, the widget shows nowhere."
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:53
+msgid "Message"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:54
+msgid "Question with choices"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:55
+msgid "Are we open now?"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:56
+msgid "Buttons (quick actions)"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:57
+msgid "End"
+msgstr ""
+
+#. translators: 1: Step ID, 2: Choice label.
+#: assets-src/admin/screens/flows.jsx:71
+#, js-format
+msgid "%1$s: the choice “%2$s” no longer has a next step"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:80
+msgid "next step"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:81
+msgid "step when open"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:82
+msgid "step when closed"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:83
+msgid "step when hours are unknown"
+msgstr ""
+
+#. translators: 1: Step ID, 2: Field name, e.g. "next step".
+#: assets-src/admin/screens/flows.jsx:87
+#, js-format
+msgid "%1$s: %2$s cleared"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:127
+#: assets-src/admin/screens/offers.jsx:83
+#: assets-src/admin/screens/setup.jsx:214
+#: assets-src/admin/screens/setup.jsx:1286
+msgid "None"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:143
+msgid "— End the conversation —"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:197
+#: assets-src/admin/screens/flows.jsx:682
+msgid "First step"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:209
+msgid "Choose another first step before deleting this one."
+msgstr ""
+
+#. translators: %s: Step ID.
+#: assets-src/admin/screens/flows.jsx:222
+#, js-format
+msgid "Delete %s"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:242
+#: assets-src/admin/screens/offers.jsx:208
+msgid "Text"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:245
+msgid "Optional. Shown before the conversation continues."
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:261
+msgid "Next step"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:274
+msgid "Uses your opening hours (Behaviour screen)."
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:282
+msgid "If we are open now"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:289
+msgid "If we are closed"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:293
+msgid "If no opening hours are set (empty: same as closed)"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:321
+msgid "Choices"
+msgstr ""
+
+#. translators: %d: Choice number.
+#: assets-src/admin/screens/flows.jsx:329
+#, js-format
+msgid "Choice %d"
+msgstr ""
+
+#. translators: %d: Choice number.
+#: assets-src/admin/screens/flows.jsx:343
+#, js-format
+msgid "Choice %d label"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:366
+msgid "Then go to"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:373
+msgid "— No next step —"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:392
+msgid "And run"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:415
+msgid "Urgent (shown in red)"
+msgstr ""
+
+#. translators: %s: Item name.
+#: assets-src/admin/screens/flows.jsx:516
+#: assets-src/admin/screens/page-actions.jsx:301
+#, js-format
+msgid "Remove “%s”"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:537
+msgid "Add a choice"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:541
+msgid "A step can have up to 8 choices."
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:553
+msgid "Buttons (up to 3 quick actions)"
+msgstr ""
+
+#. translators: %d: Button number.
+#: assets-src/admin/screens/flows.jsx:564
+#, js-format
+msgid "Button %d"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:602
+msgid "A guided conversation asks visitors simple questions with buttons. Start one from a quick action of the type “Guided conversation”."
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:635
+msgid "Try this flow"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:652
+msgid "There are no guided conversations yet."
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:669
+#: assets-src/admin/screens/flows.jsx:759
+#: assets-src/admin/screens/forms.jsx:163
+#: assets-src/admin/screens/forms.jsx:569
+#: assets-src/admin/screens/offers.jsx:190
+#: assets-src/admin/screens/offers.jsx:277
+msgid "Title"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:705
+msgid "The step was deleted. These links pointed to it and were cleared:"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:726
+msgid "Add a step"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:746
+msgid "Add step"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:755
+msgid "Add a guided conversation"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:787
+msgid "Delete guided conversation?"
+msgstr ""
+
+#: assets-src/admin/screens/flows.jsx:791
+msgid "Delete step?"
+msgstr ""
+
+#. translators: %s: Flow title.
+#: assets-src/admin/screens/flows.jsx:797
+#, js-format
+msgid "“%s” will be removed when you save. If a quick action still uses it, saving will tell you which one to change first."
+msgstr ""
+
+#. translators: %s: Step ID.
+#: assets-src/admin/screens/flows.jsx:805
+#, js-format
+msgid "%s will be removed. Steps and choices that lead to it will be cleared."
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:48
+msgid "Short text"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:51
+msgid "Long text"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:52
+msgid "Dropdown"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:53
+#: assets-src/admin/screens/inbox.jsx:362
+msgid "Date"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:86
+msgid "Option 1"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:120
+msgid "Forms collect enquiries in the chat. Open one from a quick action of the type “Form”. A consent checkbox is added to every form automatically (Privacy screen)."
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:149
+msgid "There are no forms yet."
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:173
+msgid "Send button label"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:177
+msgid "Leave empty for “Send”."
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:189
+msgid "Thank-you message"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:193
+msgid "Shown after sending. Leave empty for the default message."
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:205
+msgid "Fields"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:354
+msgid "Required"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:363
+msgid "Placeholder"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:378
+msgid "Maximum length"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:403
+msgid "Options"
+msgstr ""
+
+#. translators: %d: Option number.
+#: assets-src/admin/screens/forms.jsx:417
+#: assets-src/admin/screens/forms.jsx:487
+#, js-format
+msgid "Option %d"
+msgstr ""
+
+#. translators: %d: Option number.
+#: assets-src/admin/screens/forms.jsx:444
+#, js-format
+msgid "Remove option %d"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:501
+msgid "Add an option"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:520
+msgid "Add a field"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:550
+msgid "Add field"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:555
+msgid "A form can have up to 12 fields."
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:566
+msgid "Add a form"
+msgstr ""
+
+#: assets-src/admin/screens/forms.jsx:598
+msgid "Delete form?"
+msgstr ""
+
+#. translators: %s: Form title.
+#: assets-src/admin/screens/forms.jsx:601
+#, js-format
+msgid "“%s” will be removed when you save. If a quick action still uses it, saving will tell you which one to change first. Leads already received are kept."
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:31
+msgid "New"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:32
+msgid "Contacted"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:34
+msgid "Spam"
+msgstr ""
+
+#. translators: %d: Lead ID.
+#: assets-src/admin/screens/inbox.jsx:117
+#, js-format
+msgid "Lead #%d"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:126
+msgid "Received"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:163
+#: assets-src/admin/screens/inbox.jsx:301
+#: assets-src/admin/screens/inbox.jsx:374
+msgid "Status"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:178
+msgid "Back to the list"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:187
+msgid "Delete lead"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:240
+msgid "Status updated."
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:255
+msgid "Lead deleted."
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:283
+msgid "Delete this lead?"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:284
+msgid "The lead and all its details are deleted for good."
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:304
+#: assets-src/admin/screens/inbox.jsx:319
+msgid "All"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:337
+msgid "Export CSV"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:350
+msgid "No leads yet."
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:357
+msgid "Leads"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:365
+#: assets-src/admin/screens/page-actions.jsx:499
+msgid "Name"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:378
+msgid "Actions"
+msgstr ""
+
+#. translators: %s: Lead name or email.
+#: assets-src/admin/screens/inbox.jsx:405
+#, js-format
+msgid "View lead from %s"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:416
+msgid "View"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:431
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: Page, 2: Pages, 3: Total leads.
+#: assets-src/admin/screens/inbox.jsx:436
+#, js-format
+msgid "Page %1$d of %2$d (%3$d leads)"
+msgstr ""
+
+#: assets-src/admin/screens/inbox.jsx:452
+#: assets-src/admin/screens/setup.jsx:110
+msgid "Next"
+msgstr ""
+
+#: assets-src/admin/screens/integrations.jsx:68
+msgid "This address is already in the list."
+msgstr ""
+
+#. translators: %s: Email addresses.
+#: assets-src/admin/screens/integrations.jsx:88
+#, js-format
+msgid "Test email sent to: %s"
+msgstr ""
+
+#: assets-src/admin/screens/integrations.jsx:108
+msgid "Notification emails"
+msgstr ""
+
+#: assets-src/admin/screens/integrations.jsx:111
+msgid "New enquiries are emailed to these addresses. With none, they go to the site admin email."
+msgstr ""
+
+#. translators: %s: Email address.
+#: assets-src/admin/screens/integrations.jsx:126
+#, js-format
+msgid "Remove %s"
+msgstr ""
+
+#: assets-src/admin/screens/integrations.jsx:175
+msgid "You can add up to 10 addresses."
+msgstr ""
+
+#: assets-src/admin/screens/integrations.jsx:186
+msgid "Test email"
+msgstr ""
+
+#: assets-src/admin/screens/integrations.jsx:189
+msgid "Save your changes first. The test goes to the saved addresses."
+msgstr ""
+
+#: assets-src/admin/screens/integrations.jsx:193
+msgid "Sends a test to the saved addresses (or the site admin email), so you can check that emails arrive."
+msgstr ""
+
+#: assets-src/admin/screens/integrations.jsx:207
+msgid "Send test email"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:135
+msgid "Index status"
+msgstr ""
+
+#. translators: 1: Items done, 2: Total items.
+#: assets-src/admin/screens/knowledge.jsx:166
+#, js-format
+msgid "Rebuilding: %1$d of %2$d done…"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:173
+msgid "Rebuilding: starting…"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:181
+msgid "Rebuild progress"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:200
+msgid "The rebuild has not started after a minute. It runs in the background with WP-Cron, which may be blocked or turned off on this site (DISABLE_WP_CRON), or only runs when someone visits. Ask your host to set up a real cron job, or check again later."
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:208
+msgid "The last rebuild finished."
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:222
+msgid "Rebuild the index"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:302
+msgid "Answer from these post types"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:329
+msgid "Never answer from these pages"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:338
+msgid "Frequently asked questions"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:340
+msgid "The assistant answers from these before your pages."
+msgstr ""
+
+#. translators: %d: FAQ number.
+#: assets-src/admin/screens/knowledge.jsx:351
+#, js-format
+msgid "Question %d"
+msgstr ""
+
+#. translators: %d: FAQ number.
+#: assets-src/admin/screens/knowledge.jsx:368
+#, js-format
+msgid "Answer %d"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:392
+msgid "Add an FAQ"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:394
+msgid "Question"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:401
+msgid "Answer"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:419
+msgid "Add FAQ"
+msgstr ""
+
+#: assets-src/admin/screens/knowledge.jsx:428
+msgid "Delete FAQ?"
+msgstr ""
+
+#. translators: %s: Item name.
+#: assets-src/admin/screens/knowledge.jsx:431
+#: assets-src/admin/screens/offers.jsx:314
+#, js-format
+msgid "“%s” will be removed when you save."
+msgstr ""
+
+#: assets-src/admin/screens/offers.jsx:104
+msgid "Offers appear in the widget’s Offers tab. The tab is hidden when there are none."
+msgstr ""
+
+#: assets-src/admin/screens/offers.jsx:222
+msgid "Button label"
+msgstr ""
+
+#: assets-src/admin/screens/offers.jsx:226
+msgid "Leave empty for “Find out more”."
+msgstr ""
+
+#: assets-src/admin/screens/offers.jsx:241
+msgid "Button runs"
+msgstr ""
+
+#: assets-src/admin/screens/offers.jsx:255
+msgid "Featured (highlighted)"
+msgstr ""
+
+#: assets-src/admin/screens/offers.jsx:274
+msgid "Add an offer"
+msgstr ""
+
+#: assets-src/admin/screens/offers.jsx:297
+msgid "You can have up to 6 offers."
+msgstr ""
+
+#: assets-src/admin/screens/offers.jsx:311
+msgid "Delete offer?"
+msgstr ""
+
+#. translators: 1: Rule number, 2: Rule name.
+#: assets-src/admin/screens/page-actions.jsx:97
+#, js-format
+msgid "%1$d. %2$s"
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:141
+msgid "This rule matches every page (the path “/” with subpages), so the rules below it never apply. Move it to the bottom, or turn off “Also match subpages” to match only the home page."
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:145
+msgid "This rule matches every page (the path “/” with subpages). Turn off “Also match subpages” to match only the home page."
+msgstr ""
+
+#. translators: %s: Rule numbers, e.g. "1, 3".
+#: assets-src/admin/screens/page-actions.jsx:155
+#, js-format
+msgid "This rule can never match: rule %s above already covers all of its pages and paths. Move it higher, or change its pages and paths."
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:165
+msgid "Name (only you see it)"
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:177
+msgid "Pages"
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:184
+msgid "Paths (one per line)"
+msgstr ""
+
+#. translators: %s: Site home path, e.g. "/".
+#: assets-src/admin/screens/page-actions.jsx:190
+#, js-format
+msgid "Relative to your site home (%s). For example /services/implants/"
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:205
+msgid "Also match subpages"
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:206
+msgid "For paths: /services/ also matches /services/implants/."
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:218
+msgid "Actions on these pages"
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:224
+msgid "Shown after your pinned actions, in this order (up to 5)."
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:317
+msgid "Add an action"
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:342
+msgid "No quick actions yet. Create one under Quick actions."
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:353
+msgid "Add a question"
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:357
+msgid "A button that asks the assistant this question (shown only on these pages)."
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:377
+msgid "Add question"
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:382
+msgid "A rule can show up to 5 actions."
+msgstr ""
+
+#. translators: %d: Maximum number of quick actions.
+#: assets-src/admin/screens/page-actions.jsx:392
+#, js-format
+msgid "You already have %d quick actions, the most allowed. Delete some under Quick actions to add questions."
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:447
+msgid "Show different quick actions on certain pages, for example questions about the service a visitor is reading about. Pinned actions (Quick actions screen) always come first. The first rule that matches a page wins, so put the most specific rules at the top."
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:454
+msgid "No page rules yet."
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:496
+msgid "Add a rule"
+msgstr ""
+
+#: assets-src/admin/screens/page-actions.jsx:525
+msgid "Delete page rule?"
+msgstr ""
+
+#. translators: %s: Rule name.
+#: assets-src/admin/screens/page-actions.jsx:528
+#, js-format
+msgid "“%s” will be removed when you save. Its actions stay under Quick actions."
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:53
+msgid "Keep leads for (days)"
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:54
+msgid "Older leads are deleted automatically once a day. 1 to 3650 days."
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:69
+msgid "Consent text"
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:70
+msgid "Shown next to the checkbox on every form, as plain text (formatting is removed). A link to your privacy policy is added after it automatically. Leave empty for the default text."
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:82
+msgid "Show “Powered by DevRivo”"
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:83
+msgid "A small link at the bottom of the chat panel. Off by default; turning it on helps others find this free plugin."
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:92
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:96
+msgid "Settings, leads and the knowledge index are removed when you delete the plugin from the Plugins screen. Deactivating keeps everything."
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:110
+msgid "WordPress privacy tools"
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:113
+msgid "Leads are included when you export or erase a person’s data by email address."
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:121
+msgid "Export Personal Data"
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:126
+msgid "Erase Personal Data"
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:131
+msgid "Privacy settings (privacy policy page and suggested text)"
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:144
+msgid "Delete data on uninstall?"
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:152
+msgid "When the plugin is deleted, all its settings, every lead and the knowledge index will be permanently removed. This cannot be undone. Export your leads and settings first if you may need them."
+msgstr ""
+
+#: assets-src/admin/screens/privacy.jsx:174
+msgid "Turn on"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:56
+msgid "Your site"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:57
+msgid "Choose a starting point"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:58
+msgid "Your business details"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:60
+msgid "Look and feel"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:61
+msgid "Learn from your site"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:62
+msgid "Test a question"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:63
+msgid "Go live"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:98
+msgid "Skip"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:155
+#: assets-src/admin/screens/setup.jsx:1475
+msgid "Looking at your site…"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:165
+msgid "Site name"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:167
+msgid "Tagline"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:169
+msgid "Published content"
+msgstr ""
+
+#. translators: 1: Number, 2: Post type name.
+#: assets-src/admin/screens/setup.jsx:176
+#, js-format
+msgid "%1$d %2$s"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:182
+msgid "None yet"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:184
+msgid "Plugins we work with"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:188
+msgid "None found"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:190
+msgid "Privacy policy page"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:193
+msgid "Set"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:196
+msgid "Not set. Forms link to it next to the consent box."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:201
+msgid "Set one"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:206
+msgid "Contact details found"
+msgstr ""
+
+#. translators: %s: Preset name.
+#: assets-src/admin/screens/setup.jsx:222
+#, js-format
+msgid "Suggested starting point: %s"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:238
+msgid "Nothing has been changed yet. You confirm each step."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:311
+msgid "Preset"
+msgstr ""
+
+#. translators: %s: Preset name.
+#: assets-src/admin/screens/setup.jsx:318
+#, js-format
+msgid "%s (suggested)"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:330
+msgid "Your site already has its own settings. Merge keeps them; Replace overwrites the sections listed."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:341
+msgid "Apply and continue"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:387
+msgid "Business name"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:389
+msgid "WhatsApp number"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:390
+msgid "Contact email"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:391
+msgid "Booking page (https://…)"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:392
+msgid "Address"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:406
+msgid "phone number"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:407
+msgid "email address"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:408
+msgid "link"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:473
+msgid "The assistant shares these with visitors, and they fill in your quick actions."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:500
+msgid "Found on your site, please check."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:522
+msgid "Complete your quick actions"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:528
+msgid "These quick actions are hidden from visitors until they have a value. Untick any you want to leave as they are."
+msgstr ""
+
+#. translators: 1: Quick action label, 2: Field name.
+#: assets-src/admin/screens/setup.jsx:542
+#, js-format
+msgid "Fill in the %2$s for “%1$s”"
+msgstr ""
+
+#. translators: %s: Quick action label.
+#: assets-src/admin/screens/setup.jsx:557
+#, js-format
+msgid "Value for “%s”"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:575
+msgid "Set the same hours for the days below"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:581
+msgid "You already have opening hours. Turn this on only to replace them."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:585
+msgid "You can fine-tune them later under Behaviour."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:620
+msgid "Opens"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:627
+msgid "Closes"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:647
+msgid "Send new enquiries to this email"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:666
+#: assets-src/admin/screens/setup.jsx:945
+#: assets-src/admin/screens/setup.jsx:1020
+msgid "Save and continue"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:755
+msgid "Use Guided mode for now"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:758
+msgid "In Guided mode the assistant answers from your pages and FAQs, with buttons and forms. No AI account is needed, and you can add AI later."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:804
+msgid "To use AI answers, install an AI provider plugin (Anthropic, Google or OpenAI), then come back to this step."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:811
+msgid "Find AI provider plugins"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:822
+msgid "An AI provider plugin is installed but not connected yet. Add your key in Settings → Connectors, then come back to this step."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:922
+msgid "AI stops for the rest of the month at this limit, and Guided answers take over."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:936
+msgid "Turn on AI answers"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1053
+msgid "The assistant learns from your published pages, posts and FAQs. This runs in the background: you can continue straight away."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1103
+msgid "Too many test questions in a short time. Please wait a moment."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1107
+msgid "The assistant could not answer. Please try again."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1115
+msgid "The question could not be sent. Please check your connection."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1130
+msgid "Your question"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1131
+msgid "Ask what a visitor would ask, e.g. about your services or opening hours."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1148
+msgid "Ask"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1152
+msgid "Thinking…"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1163
+msgid "Answered by AI"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1167
+msgid "Guided mode (from your pages and FAQs)"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1243
+msgid "Your assistant is live. Visitors can see it now."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1247
+msgid "Setup is finished. The assistant stays off until you turn it on in the Dashboard."
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1258
+#: assets-src/admin/screens/setup.jsx:1331
+msgid "View your site (opens in a new tab)"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1266
+msgid "Go to the dashboard"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1281
+msgid "Starting point"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1292
+msgid "Answers"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1295
+msgid "AI, with Guided mode as backup"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1299
+msgid "Guided mode"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1305
+msgid "Off"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1316
+msgid "Turn on the assistant"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1324
+msgid "Finish without turning it on"
+msgstr ""
+
+#. translators: 1: Step number, 2: Number of steps, 3: Step title.
+#: assets-src/admin/screens/setup.jsx:1444
+#, js-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr ""
+
+#: assets-src/admin/screens/setup.jsx:1453
+msgid "Setup progress"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:45
+msgid "How should it be applied?"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:49
+msgid "Merge (recommended)"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:51
+msgid "Only fills sections you have not changed yet. Your own items stay as they are."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:57
+msgid "Replace"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:59
+msgid "Uses the preset’s content for every section it includes."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:74
+msgid "These sections will be replaced. Your own items in them will be overwritten:"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:90
+msgid "You can undo this afterwards with “Undo last change”."
+msgstr ""
+
+#. translators: %s: Preset title.
+#: assets-src/admin/screens/tools.jsx:121
+#, js-format
+msgid "Apply “%s”"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:145
+msgid "Replace sections"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:146
+msgid "Merge"
+msgstr ""
+
+#. translators: %s: Section names.
+#: assets-src/admin/screens/tools.jsx:244
+#, js-format
+msgid "Preset applied. Updated: %s."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:250
+msgid "Preset applied. Nothing needed to change: you have already edited every section it includes."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:274
+msgid "Your previous settings are back."
+msgstr ""
+
+#. translators: %s: Section names.
+#: assets-src/admin/screens/tools.jsx:337
+#, js-format
+msgid "Settings imported: %s."
+msgstr ""
+
+#. translators: %s: Section name.
+#: assets-src/admin/screens/tools.jsx:396
+#, js-format
+msgid "“%s” is back to its defaults."
+msgstr ""
+
+#. translators: 1: Preset title, 2: Date and time.
+#: assets-src/admin/screens/tools.jsx:418
+#, js-format
+msgid "Restores your settings from before the preset “%1$s” was applied (%2$s)."
+msgstr ""
+
+#. translators: %s: Date and time.
+#: assets-src/admin/screens/tools.jsx:427
+#, js-format
+msgid "Restores your settings from before the last import (%s)."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:443
+msgid "Industry presets"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:446
+msgid "Ready-made quick actions, conversations and texts for your type of business. Everything stays editable."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:461
+msgid "Active"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:475
+msgid "Apply…"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:491
+msgid "Undo last change"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:494
+msgid "Restores your settings to how they were before the most recent preset or import. Only that one change can be undone."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:506
+msgid "Export and import"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:509
+msgid "Download all settings as a JSON file, for a backup or to copy them to another site. Leads are not included."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:515
+msgid "The file includes your notification email addresses and business contact details, so share it carefully."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:526
+msgid "Export settings"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:533
+msgid "Import a settings file (.json, up to 1 MB)"
+msgstr ""
+
+#. translators: %s: Site address.
+#: assets-src/admin/screens/tools.jsx:564
+#, js-format
+msgid "Exported from %s."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:573
+msgid "Sections to import"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:596
+msgid "Keep this site’s page selections, avatar and AI connection"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:600
+msgid "Recommended when the file comes from another site: page IDs, the avatar image and the AI provider, model and limit are kept as they are here."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:608
+msgid "The chosen sections replace yours. Everything is checked first: if anything is invalid, nothing changes. You can undo the import with “Undo last change”."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:622
+msgid "Import"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:632
+msgid "Setup wizard"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:635
+msgid "Walk through the setup steps again. Your current settings are kept and shown in each step."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:647
+msgid "Run setup again"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:654
+msgid "Reset a section"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:658
+msgid "Section"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:681
+msgid "Reset to defaults"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:697
+msgid "Undo last change?"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:699
+msgid "Undo"
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:706
+msgid "Reset to defaults?"
+msgstr ""
+
+#. translators: %s: Section name.
+#: assets-src/admin/screens/tools.jsx:709
+#, js-format
+msgid "All settings in “%s” go back to their defaults. This cannot be undone."
+msgstr ""
+
+#: assets-src/admin/screens/tools.jsx:715
+msgid "Reset"
+msgstr ""

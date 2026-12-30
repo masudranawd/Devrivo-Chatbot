@@ -126,7 +126,7 @@ export default function Offers( { notify, setDirty } ) {
 														size="small"
 														icon="arrow-up-alt2"
 														label={ sprintf(
-															/* translators: %s: Offer title. */
+															/* translators: %s: Item name. */
 															__(
 																'Move “%s” up',
 																'devrivo-chatbot'
@@ -149,7 +149,7 @@ export default function Offers( { notify, setDirty } ) {
 														size="small"
 														icon="arrow-down-alt2"
 														label={ sprintf(
-															/* translators: %s: Offer title. */
+															/* translators: %s: Item name. */
 															__(
 																'Move “%s” down',
 																'devrivo-chatbot'
@@ -310,7 +310,7 @@ export default function Offers( { notify, setDirty } ) {
 				<ConfirmModal
 					title={ __( 'Delete offer?', 'devrivo-chatbot' ) }
 					message={ sprintf(
-						/* translators: %s: Offer title. */
+						/* translators: %s: Item name. */
 						__(
 							'“%s” will be removed when you save.',
 							'devrivo-chatbot'

@@ -19,7 +19,7 @@ use DevRivo\Chatbot\Knowledge\Rebuild;
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Removes the plugin's capability and cron events on every site, and its data
+ * Removes the plugin's capability, cron events and transients on every site, and its data
  * (options, and the leads and index tables) only on sites where the admin opted in
  * (Privacy → Delete data on uninstall).
  */
@@ -78,6 +78,8 @@ final class Uninstaller {
 			wp_unschedule_hook( $hook );
 		}
 
+		self::delete_transients();
+
 		if ( ! Settings::delete_data_on_uninstall() ) {
 			return;
 		}
@@ -88,5 +90,24 @@ final class Uninstaller {
 
 		Leads::drop_table();
 		Index::drop_table();
+	}
+
+	/**
+	 * Deletes the plugin's transients (AI model lists, AI availability and rate-limit
+	 * counters). They are caches, not site data, so they go on every uninstall. With a
+	 * persistent object cache they are not in the database and simply expire.
+	 */
+	private static function delete_transients(): void {
+		global $wpdb;
+
+		foreach ( array( '_transient_', '_transient_timeout_' ) as $prefix ) {
+			// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Uninstall only: no core API deletes transients by prefix, and their keys are hashes.
+			$wpdb->query(
+				$wpdb->prepare(
+					"DELETE FROM {$wpdb->options} WHERE option_name LIKE %s",
+					$wpdb->esc_like( $prefix . 'devrivo_chatbot_' ) . '%'
+				)
+			);
+		}
 	}
 }
