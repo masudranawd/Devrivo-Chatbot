@@ -53,7 +53,7 @@ final class FulltextDriver implements SearchDriverInterface {
 
 		$suppress = $wpdb->suppress_errors( true );
 		// phpcs:disable WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.UnfinishedPrepare, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- $where only adds %s placeholders.
-		$rows = $wpdb->get_results( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Custom table; visitor queries are never cached or stored.
+		$rows = $wpdb->get_results( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, PluginCheck.Security.DirectDB.UnescapedDBParameter -- Custom table, visitor queries never cached; $where is fixed SQL + array_fill %s placeholders, values go through $wpdb->prepare().
 			$wpdb->prepare(
 				"SELECT id, source, object_id, source_key, title, content, MATCH (title, content) AGAINST (%s IN BOOLEAN MODE) AS score
 				FROM %i WHERE MATCH (title, content) AGAINST (%s IN BOOLEAN MODE){$where}
