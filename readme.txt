@@ -8,48 +8,83 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A free, customisable AI assistant for any WordPress site. Answers questions from your content, captures leads and guides visitors.
+A free website assistant with quick actions, guided flows, enquiry forms and answers from your own content. AI is optional, nothing is locked.
 
 == Description ==
 
-DevRivo Chatbot adds a friendly assistant to your website that helps visitors find information, ask questions, and get in touch. It works on any type of site: business and corporate sites, healthcare practices, portfolios, blogs, agencies and more.
+**DevRivo Chatbot helps your visitors find answers and get in touch, without sending them away from your site.**
 
-It is completely free. There are no licence keys, no subscriptions and no locked features.
+A small launcher sits in the corner of every page. One tap shows the things visitors ask for most: book a consultation, request a callback, call or WhatsApp you, find an article, or ask a question. The assistant answers from your own pages, posts and FAQs, links to the right page, and collects enquiries in a simple inbox inside WordPress.
 
-**Two ways to run it**
+It works on any kind of site: service businesses, healthcare and clinics, agencies, consultants, portfolios, blogs and company websites.
 
-* **Guided mode (no AI needed):** quick-action buttons, guided conversations, forms and keyword search across your site content. Works out of the box with no external services.
-* **AI mode:** natural-language answers based on your own pages, posts and FAQs, with links to the right page. Uses the AI provider you connect in WordPress (Settings → Connectors). You stay in control of your provider account and costs.
+= Why DevRivo Chatbot is different =
 
-If AI is unavailable for any reason, the assistant automatically switches to Guided mode, so visitors never see a broken chat.
+* **Useful without AI.** Guided mode gives visitors quick actions, step-by-step conversations, forms and site search with no external service at all. Many sites never need more.
+* **AI on your terms.** AI mode is optional. It runs through the WordPress AI Client and the provider you connect under Settings → Connectors (Anthropic, Google or OpenAI). The plugin never stores or reads API keys, and a monthly token limit keeps costs predictable.
+* **Never a broken chat.** If the AI provider is slow, unavailable or over its limit, the assistant switches to Guided mode automatically, so visitors still get an answer.
+* **Answers from your own content.** Replies are grounded in your published pages, posts and FAQs (including Elementor pages), with links to the source page. The assistant is instructed not to invent prices, opening hours or policies, and to offer a form instead of collecting personal details in the chat.
+* **Questions that change with the page.** Pin your most important actions on every page, and show different questions on each page or section: implant questions on the implants page, pricing questions on the pricing page. Matching happens in the browser, so it keeps working with page caching.
+* **Completely free.** Every feature is included. No licence keys, no subscriptions, no paid add-ons, no locked settings and no upgrade notices.
+* **Privacy first.** No cookies, no tracking, no chat transcripts stored. Leads stay in your own database and work with WordPress's personal data export and erase tools.
 
-**Features**
+= How it works =
+
+1. **Install and run the setup wizard.** It scans your site, suggests a preset and finds the contact details on your contact page. Nothing is saved until you confirm.
+2. **Choose a preset and make it yours.** Start from Business, Healthcare, Portfolio/Blog or Agency. Every action, conversation, form and text is editable.
+3. **Turn it on.** Visitors see your quick actions straight away. Enquiries arrive in the leads inbox and by email.
+4. **Add AI later if you want.** Connect a provider, pick a model and a monthly limit, and the assistant starts answering in natural language.
+
+= Features =
+
+**For your visitors**
 
 * Floating launcher with quick actions that can open automatically
-* Customisable quick actions: links, forms, guided flows, phone, WhatsApp, email, site search and questions for the assistant
-* Page-specific quick actions: pinned actions on every page, plus actions and questions that change with the page (works with page caching)
-* Presets for business, healthcare, portfolio/blog and agency sites to get started fast, all fully editable
-* Setup wizard that scans your site and suggests a preset and your contact details
-* Answers grounded in your own site content, with links to source pages
-* Inline forms for enquiries, quotes, callbacks and booking requests
-* Link to any booking page you already use
+* Quick actions for links, booking pages, phone, WhatsApp, email, forms, guided conversations, site search and questions
+* Guided conversations with choices, call-to-action buttons and open/closed answers based on your opening hours
+* Inline forms for enquiries, callbacks, quotes and appointment requests, with a consent checkbox
+* Answers with links to the right page on your site
 * Offers panel for current promotions
-* Leads inbox with email notifications and CSV export
-* Opening-hours awareness
-* Appearance settings with live preview, light and dark mode, a bundled font (Figtree) and a text size option
-* Display rules: choose pages, post types and devices
-* Privacy tools: consent checkbox, data retention, and support for WordPress personal data export and erase
-* Settings import and export
-* Lightweight: the widget loads only when needed
-* Translation ready
+* Replies in the visitor's language in AI mode
+* Keyboard navigation, screen-reader labels, visible focus and reduced-motion support
+* Mobile-friendly, right-to-left ready and translation ready
 
-**Credits**
+**For site owners**
 
-The widget uses the Figtree font by Erik Kennedy and the Figtree Project Authors (https://github.com/erikdkennedy/figtree), licensed under the SIL Open Font License 1.1. It is bundled with the plugin (assets/fonts/figtree, with its licence) and loads from your own site. No font is loaded from Google Fonts or any other service.
+* Setup wizard with site scan, preset suggestion and business profile
+* Four editable presets: Business, Healthcare, Portfolio/Blog and Agency
+* Page-specific quick actions with pinned actions on every page
+* Editors for quick actions, guided conversations, forms, offers and FAQs
+* Leads inbox with status, filters and CSV export
+* Email notifications with a test-email button
+* Appearance settings with live desktop and mobile preview, light and dark mode, the bundled Figtree font and a text size option
+* Display rules by page, post type and device
+* Knowledge index of your pages, posts and FAQs, built in the background
+* Monthly AI token limit and usage meter
+* Settings import and export, presets with one-step undo
 
-**Source code**
+**For developers**
 
-The full, human-readable source (including the uncompiled JavaScript in `assets-src/`) is on GitHub: https://github.com/masudranawd/Devrivo-Chatbot
+* Over 30 documented actions and filters for action types, presets, knowledge sources, the AI prompt and tools, leads and notifications
+* REST API under devrivo-chatbot/v1 with capability checks on every admin route
+* Custom capability (devrivo_chatbot_manage) so you can give a client or editor access without full admin rights
+* Full readable source on GitHub
+
+= Built the WordPress way =
+
+* **Lightweight:** a small loader (about 7 KB) shows the launcher; the full widget loads only when a visitor interacts or the browser is idle. Nothing loads on pages where the widget is hidden, and admin scripts load only on the plugin's own screens.
+* **Local assets only:** scripts, styles and the font are bundled with the plugin. Nothing is loaded from a CDN or Google Fonts.
+* **Native admin:** built with WordPress's own React components, so it looks and feels like the rest of wp-admin.
+* **Secure by default:** capability checks and nonces on admin actions, validated and sanitised settings, prepared database queries, and rate-limited, spam-protected public endpoints. Site content and visitor messages are treated as data, never as instructions to the AI.
+* **No credit links by default:** an optional "Powered by DevRivo" link is off unless you turn it on.
+
+= Credits =
+
+The widget uses the Figtree font by Erik Kennedy and the Figtree Project Authors (https://github.com/erikdkennedy/figtree), licensed under the SIL Open Font License 1.1. It is bundled with the plugin (assets/fonts/figtree, with its licence) and loads from your own site.
+
+= Source code =
+
+The full, human-readable source, including the uncompiled JavaScript in `assets-src/`, is on GitHub: https://github.com/masudranawd/Devrivo-Chatbot
 
 == External services ==
 
@@ -90,8 +125,10 @@ Site owners are responsible for reviewing their chosen provider's terms and for 
 
 1. In your WordPress admin, go to Plugins → Add New Plugin and search for "DevRivo Chatbot".
 2. Click Install Now, then Activate.
-3. Click "Set up your assistant" in the notice on the Plugins screen, or "Start setup" on the DevRivo Chatbot dashboard. The setup wizard scans your site, suggests a preset and the contact details it found (nothing is saved until you confirm), then walks you through your business details, AI, appearance, the knowledge index and a test question before you turn the assistant on.
-4. Optional: to use AI mode, install an AI provider plugin (AI Provider for Anthropic, AI Provider for Google or AI Provider for OpenAI), add your key under Settings → Connectors, then in the plugin's AI settings (or the wizard's AI step) choose the provider, a model and a monthly token limit, and turn AI on.
+3. Click "Set up your assistant" in the notice on the Plugins screen, or "Start setup" on the DevRivo Chatbot dashboard. The wizard walks you through your business details, a preset, AI (optional), appearance, the knowledge index and a test question before you turn the assistant on.
+4. Optional, for AI mode: install an AI provider plugin (AI Provider for Anthropic, AI Provider for Google or AI Provider for OpenAI), add your key under Settings → Connectors, then choose the provider, a model and a monthly token limit in DevRivo Chatbot → AI.
+
+**Requirements:** WordPress 7.0 or later and PHP 8.1 or later. AI mode uses the AI Client included in WordPress 7.0.
 
 == Frequently Asked Questions ==
 
@@ -148,55 +185,6 @@ Yes. The plugin provides documented actions and filters for action types, preset
 
 = 1.0.0 =
 * First public release.
-* Uninstall now also removes the plugin's temporary cached data (transients).
-* Adds a translation template (languages/devrivo-chatbot.pot).
-* Readme: accurate feature list, Privacy section and updated provider links.
-
-= 0.13.1 =
-* Allow up to 100 quick actions for page-specific questions.
-
-= 0.13.0 =
-* Page-specific quick actions: pinned actions on every page plus questions that change with the page.
-
-= 0.12.1 =
-* Fix: admin menu missing after deleting and reinstalling the plugin.
-
-= 0.12.0 =
-* Typography: bundled Figtree font, consistent type scale independent of the theme, text size option.
-
-= 0.11.0 =
-* Setup wizard: site scan, preset suggestion, business profile, AI setup, appearance, knowledge, test and go live.
-
-= 0.10.0 =
-* Admin app: flows editor, form builder, offers, knowledge and FAQs, integrations, privacy, tools (presets, import/export, reset).
-
-= 0.9.0 =
-* Admin app: dashboard, appearance with live preview, display rules, behaviour and opening hours, quick actions, AI settings, leads inbox with CSV export.
-
-= 0.8.0 =
-* AI answers from your own site content through the WordPress AI Client, with tools, guardrails, monthly token limit and automatic fallback to Guided mode.
-
-= 0.7.0 =
-* Knowledge index and site search: answers from your pages, posts and FAQs (works with Elementor).
-
-= 0.6.0 =
-* Enquiry forms with consent, leads storage, email notifications, privacy export/erase and retention.
-
-= 0.5.0 =
-* Working quick actions (link, call, WhatsApp, email) and guided conversation flows; opening hours.
-
-= 0.4.0 =
-* Front-end widget: launcher, quick-action popover, Home and Offers panel, display rules.
-
-= 0.3.0 =
-* Industry presets (Business, Healthcare, Portfolio/Blog, Agency) with apply, merge and undo.
-
-= 0.2.0 =
-* Settings storage, validation and REST API.
-* New capability devrivo_chatbot_manage, granted to administrators.
-
-= 0.1.0 =
-* Initial development version.
 
 == Upgrade Notice ==
 
