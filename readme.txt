@@ -1,10 +1,10 @@
 === DevRivo Chatbot ===
-Contributors: devrivo
-Tags: chatbot, ai, lead generation, customer support, live chat
+Contributors: derivoplugins
+Tags: chatbot, ai, lead generation, customer support, faq
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 0.13.1
+Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,31 +12,34 @@ A free, customisable AI assistant for any WordPress site. Answers questions from
 
 == Description ==
 
-DevRivo Chatbot adds a friendly assistant to your website that helps visitors find information, ask questions, and get in touch. It works on any type of site: business and corporate, healthcare, WooCommerce stores, construction, real estate, portfolios, blogs, and agencies.
+DevRivo Chatbot adds a friendly assistant to your website that helps visitors find information, ask questions, and get in touch. It works on any type of site: business and corporate sites, healthcare practices, portfolios, blogs, agencies and more.
 
 It is completely free. There are no licence keys, no subscriptions and no locked features.
 
 **Two ways to run it**
 
 * **Guided mode (no AI needed):** quick-action buttons, guided conversations, forms and keyword search across your site content. Works out of the box with no external services.
-* **AI mode:** natural-language answers based on your own pages, posts and products, with links to the right page. Uses the AI provider you connect in WordPress (Settings → Connectors). You stay in control of your provider account and costs.
+* **AI mode:** natural-language answers based on your own pages, posts and FAQs, with links to the right page. Uses the AI provider you connect in WordPress (Settings → Connectors). You stay in control of your provider account and costs.
 
 If AI is unavailable for any reason, the assistant automatically switches to Guided mode, so visitors never see a broken chat.
 
 **Features**
 
 * Floating launcher with quick actions that can open automatically
-* Customisable quick actions: links, forms, guided flows, phone, WhatsApp, email, questions for the assistant and more
+* Customisable quick actions: links, forms, guided flows, phone, WhatsApp, email, site search and questions for the assistant
 * Page-specific quick actions: pinned actions on every page, plus actions and questions that change with the page (works with page caching)
-* Industry presets to get started fast, all fully editable
+* Presets for business, healthcare, portfolio/blog and agency sites to get started fast, all fully editable
+* Setup wizard that scans your site and suggests a preset and your contact details
 * Answers grounded in your own site content, with links to source pages
 * Inline forms for enquiries, quotes, callbacks and booking requests
-* Booking-link handoff to any booking page
-* Leads inbox with email notifications
+* Link to any booking page you already use
+* Offers panel for current promotions
+* Leads inbox with email notifications and CSV export
 * Opening-hours awareness
 * Appearance settings with live preview, light and dark mode, a bundled font (Figtree) and a text size option
 * Display rules: choose pages, post types and devices
 * Privacy tools: consent checkbox, data retention, and support for WordPress personal data export and erase
+* Settings import and export
 * Lightweight: the widget loads only when needed
 * Translation ready
 
@@ -52,7 +55,7 @@ The full, human-readable source (including the uncompiled JavaScript in `assets-
 
 This plugin can use an external AI service to answer visitor questions. This only happens when the site administrator has **turned on AI mode, chosen a model and set a monthly token limit**, and an AI provider plugin is installed and connected under Settings → Connectors. In Guided mode, no data is sent to any external AI service.
 
-**How:** the plugin never contacts an AI service itself and never stores or reads API keys. Requests are made through the WordPress AI Client by the AI provider plugin the site administrator installed (AI Provider for Anthropic, Google or OpenAI).
+**How:** the plugin never contacts an AI service itself and never stores or reads API keys. Requests are made through the WordPress AI Client by the AI provider plugin the site administrator installed (AI Provider for Anthropic, AI Provider for Google or AI Provider for OpenAI).
 
 **What is sent and when:** each time a visitor sends a chat message in AI mode:
 
@@ -68,16 +71,27 @@ Depending on the provider the site administrator connected, the request goes to:
 
 * Anthropic (Claude): [Commercial terms](https://www.anthropic.com/legal/commercial-terms), [Privacy policy](https://www.anthropic.com/legal/privacy)
 * OpenAI: [Services agreement](https://openai.com/policies/services-agreement/), [Privacy policy](https://openai.com/policies/privacy-policy/)
-* Google (Gemini): [Gemini API terms](https://ai.google.dev/gemini-api/terms), [Privacy policy](https://policies.google.com/privacy)
+* Google (Gemini): [Gemini API Additional Terms of Service](https://aistudio.google.com/docs/terms), [Privacy policy](https://policies.google.com/privacy)
 
 Site owners are responsible for reviewing their chosen provider's terms and for describing this processing in their own privacy policy. The plugin adds suggested text to Settings → Privacy to help with this.
 
+== Privacy ==
+
+* **Leads:** when a visitor submits a form, the plugin stores the form answers (such as name, email and message), the page URL, the consent text they agreed to and the date in a table in your own WordPress database. IP addresses are not stored with leads. If you set notification emails, a copy is sent by email from your site.
+* **Retention:** leads are deleted automatically after the number of days you choose (180 by default) by a daily background task.
+* **Export and erase:** leads are included in WordPress's personal data export and erase tools (Tools → Export/Erase Personal Data).
+* **Chat:** chat messages, AI replies and search questions are not stored by the plugin.
+* **Cookies:** the widget sets no cookies. It keeps a short-lived, signed session token in browser memory for spam protection, and one session-storage flag so the quick actions don't open again after a visitor closes them.
+* **Spam protection:** rate limits use short-lived counters keyed by a one-way hash of the session or IP address; the IP address itself is not stored.
+* **Privacy policy:** suggested text for your privacy policy is added to Settings → Privacy.
+* **Uninstall:** by default your settings and leads are kept when you delete the plugin. Turn on "Delete all plugin data when the plugin is deleted" under DevRivo Chatbot → Privacy to remove all of the plugin's settings, leads and the knowledge index when the plugin is deleted.
+
 == Installation ==
 
-1. In your WordPress admin, go to Plugins → Add New and search for "DevRivo Chatbot".
-2. Click Install, then Activate.
-3. Click "Set up your assistant" in the notice on the Plugins screen, or "Start setup" on the DevRivo Chatbot dashboard. The setup wizard scans your site, suggests a preset and the contact details it found (nothing is saved until you confirm), then walks you through AI, appearance, the knowledge index and a test question before you turn the assistant on.
-4. Optional: to use AI mode, install an AI provider plugin (AI Provider for Anthropic, Google or OpenAI), add your key under Settings → Connectors, then in the plugin's AI settings choose the provider, a model and a monthly token limit, and turn AI on.
+1. In your WordPress admin, go to Plugins → Add New Plugin and search for "DevRivo Chatbot".
+2. Click Install Now, then Activate.
+3. Click "Set up your assistant" in the notice on the Plugins screen, or "Start setup" on the DevRivo Chatbot dashboard. The setup wizard scans your site, suggests a preset and the contact details it found (nothing is saved until you confirm), then walks you through your business details, AI, appearance, the knowledge index and a test question before you turn the assistant on.
+4. Optional: to use AI mode, install an AI provider plugin (AI Provider for Anthropic, AI Provider for Google or AI Provider for OpenAI), add your key under Settings → Connectors, then in the plugin's AI settings (or the wizard's AI step) choose the provider, a model and a monthly token limit, and turn AI on.
 
 == Frequently Asked Questions ==
 
@@ -91,19 +105,19 @@ No. Guided mode works without any AI service. AI mode is optional and uses your 
 
 = Who pays for AI usage? =
 
-The site owner, directly to their chosen AI provider. The plugin includes usage limits to help keep costs predictable.
+The site owner, directly to their chosen AI provider. The plugin includes a monthly token limit to help keep costs predictable.
 
 = Will it slow down my site? =
 
 The widget is designed to be lightweight. It loads only on pages where it is shown, and the full chat loads only when a visitor interacts or the browser is idle.
 
-= Does it work with WooCommerce? =
+= Can I use it on an online store? =
 
-WooCommerce support (product search, product cards and order status) is planned for an upcoming version.
+Yes. The assistant works on any site and answers from the pages, posts and FAQs you include in its knowledge. It has no shop-specific features: it does not show product cards or look up orders.
 
 = Where are leads and conversations stored? =
 
-In your own WordPress database (leads in their own table). IP addresses are not stored with leads. You can set how long they are kept, and they are included in WordPress's personal data export and erase tools.
+Leads are stored in your own WordPress database, in their own table. IP addresses are not stored with leads. You can set how long they are kept, and they are included in WordPress's personal data export and erase tools. Chat conversations are not stored.
 
 Questions visitors ask in Guided mode are searched against your own pages and FAQs on your site. They are not stored or logged by the plugin, and they are sent in the request body, so they don't appear in URLs or server access logs.
 
@@ -111,9 +125,13 @@ Questions visitors ask in Guided mode are searched against your own pages and FA
 
 Yes. Form submissions are limited per visitor session first, so visitors who share an IP address don't block each other, with a looser limit per IP address on top. By default the plugin uses the connecting IP address and ignores headers such as X-Forwarded-For, because anyone can fake them. If all traffic reaches your server through a proxy you trust (for example Cloudflare, with your server only accepting Cloudflare's IP ranges), a developer can pass the real visitor IP with the `devrivo_chatbot_client_ip` filter.
 
+= What happens to my data when I delete the plugin? =
+
+By default your settings and leads are kept, so you can reinstall without losing anything. To remove everything, turn on "Delete all plugin data when the plugin is deleted" under DevRivo Chatbot → Privacy before deleting the plugin.
+
 = Can developers extend it? =
 
-Yes. The plugin provides documented actions and filters for custom modules, action types, presets and more.
+Yes. The plugin provides documented actions and filters for action types, presets, knowledge sources, the AI prompt and tools, leads and more. See docs/hooks.md in the GitHub repository.
 
 == Screenshots ==
 
@@ -127,6 +145,12 @@ Yes. The plugin provides documented actions and filters for custom modules, acti
 8. Leads inbox.
 
 == Changelog ==
+
+= 1.0.0 =
+* First public release.
+* Uninstall now also removes the plugin's temporary cached data (transients).
+* Adds a translation template (languages/devrivo-chatbot.pot).
+* Readme: accurate feature list, Privacy section and updated provider links.
 
 = 0.13.1 =
 * Allow up to 100 quick actions for page-specific questions.
@@ -176,47 +200,5 @@ Yes. The plugin provides documented actions and filters for custom modules, acti
 
 == Upgrade Notice ==
 
-= 0.13.1 =
-You can now have up to 100 quick actions, so page-specific questions have room.
-
-= 0.13.0 =
-Development version: adds pinned quick actions, page-specific rules (DevRivo Chatbot → Page-specific actions) and question buttons that ask the assistant.
-
-= 0.12.1 =
-Fixes the DevRivo Chatbot admin menu missing after the plugin was deleted and installed again.
-
-= 0.12.0 =
-Development version: the widget text now looks the same on every theme, with the bundled Figtree font (loaded from your own site) and a text size option under Appearance. Sites with saved settings keep their current font until you choose Figtree there.
-
-= 0.11.0 =
-Development version: adds the setup wizard (start it from the notice on the Plugins screen or the dashboard) and a business profile the assistant can share with visitors.
-
-= 0.10.0 =
-Development version: completes the admin app with guided conversations, forms, offers, knowledge and FAQs, notification emails, privacy options and tools (presets, settings import/export and reset).
-
-= 0.9.0 =
-Development version: adds the admin app under DevRivo Chatbot in the admin menu, with a live preview and a leads inbox with CSV export.
-
-= 0.8.0 =
-Development version: adds optional AI answers through the WordPress AI Client. AI stays off until you choose a provider, a model and a monthly token limit.
-
-= 0.7.0 =
-Development version: adds the knowledge index (a new table, built in the background) and "Ask a question" answers from your site.
-
-= 0.6.0 =
-Development version: adds enquiry forms, a leads table (created automatically) and privacy tools.
-
-= 0.5.0 =
-Development version: adds working quick actions, guided flows and opening hours.
-
-= 0.4.0 =
-Development version: adds the front-end widget.
-
-= 0.3.0 =
-Development version: adds industry presets.
-
-= 0.2.0 =
-Development version: adds settings storage.
-
-= 0.1.0 =
-Initial development version.
+= 1.0.0 =
+First public release.

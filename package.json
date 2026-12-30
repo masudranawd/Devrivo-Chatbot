@@ -1,6 +1,6 @@
 {
 	"name": "devrivo-chatbot",
-	"version": "0.13.1",
+	"version": "1.0.0",
 	"private": true,
 	"description": "A free, customisable AI assistant for any WordPress site.",
 	"license": "GPL-2.0-or-later",
@@ -18,7 +18,8 @@
 		"src",
 		"assets",
 		"assets-src",
-		"build"
+		"build",
+		"languages"
 	],
 	"scripts": {
 		"build": "wp-scripts build --webpack-src-dir=assets-src",

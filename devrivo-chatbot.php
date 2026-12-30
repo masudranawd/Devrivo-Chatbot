@@ -3,13 +3,14 @@
  * Plugin Name:       DevRivo Chatbot
  * Plugin URI:        https://github.com/masudranawd/Devrivo-Chatbot
  * Description:       A free, customisable AI assistant for any WordPress site. Answers questions from your content, captures leads and guides visitors.
- * Version:           0.13.1
+ * Version:           1.0.0
  * Requires at least: 7.0
  * Requires PHP:      8.1
  * Author:            DevRivo
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       devrivo-chatbot
+ * Domain Path:       /languages
  *
  * @package DevRivo\Chatbot
  */
@@ -26,7 +27,7 @@ if ( defined( 'DEVRIVO_CHATBOT_VERSION' ) ) {
 	return;
 }
 
-define( 'DEVRIVO_CHATBOT_VERSION', '0.13.1' );
+define( 'DEVRIVO_CHATBOT_VERSION', '1.0.0' );
 define( 'DEVRIVO_CHATBOT_SCHEMA_VERSION', 4 );
 define( 'DEVRIVO_CHATBOT_MIN_WP', '7.0' );
 define( 'DEVRIVO_CHATBOT_MIN_PHP', '8.1' );

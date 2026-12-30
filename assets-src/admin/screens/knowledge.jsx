@@ -427,7 +427,7 @@ export default function Knowledge( { notify, setDirty } ) {
 				<ConfirmModal
 					title={ __( 'Delete FAQ?', 'devrivo-chatbot' ) }
 					message={ sprintf(
-						/* translators: %s: Question. */
+						/* translators: %s: Item name. */
 						__(
 							'“%s” will be removed when you save.',
 							'devrivo-chatbot'

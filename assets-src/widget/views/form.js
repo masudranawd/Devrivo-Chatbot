@@ -1,5 +1,5 @@
 /**
- * Inline enquiry form, shown in the conversation (like the demo).
+ * Inline enquiry form, shown in the conversation.
  *
  * Accessible: real labels, required markers with text for screen readers,
  * errors linked with aria-describedby and the first error focused. Text is set

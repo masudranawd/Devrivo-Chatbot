@@ -244,7 +244,7 @@ export default function Actions( { notify, setDirty } ) {
 												size="small"
 												icon="arrow-up-alt2"
 												label={ sprintf(
-													/* translators: %s: Action label. */ __(
+													/* translators: %s: Item name. */ __(
 														'Move “%s” up',
 														'devrivo-chatbot'
 													),
@@ -262,7 +262,7 @@ export default function Actions( { notify, setDirty } ) {
 												size="small"
 												icon="arrow-down-alt2"
 												label={ sprintf(
-													/* translators: %s: Action label. */ __(
+													/* translators: %s: Item name. */ __(
 														'Move “%s” down',
 														'devrivo-chatbot'
 													),
@@ -330,7 +330,7 @@ export default function Actions( { notify, setDirty } ) {
 										>
 											<p className="description">
 												{ sprintf(
-													/* translators: %s: Action ID. */ __(
+													/* translators: %s: Item ID. */ __(
 														'ID: %s',
 														'devrivo-chatbot'
 													),

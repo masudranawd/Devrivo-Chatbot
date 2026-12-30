@@ -139,27 +139,33 @@ final class Leads {
 		$per_page = max( 1, min( 100, (int) ( $args['per_page'] ?? 20 ) ) );
 		$offset   = ( max( 1, (int) ( $args['page'] ?? 1 ) ) - 1 ) * $per_page;
 
-		$where  = array( '1=1' );
-		$params = array( self::table() );
-		if ( ! empty( $args['status'] ) ) {
-			$where[]  = 'status = %s';
-			$params[] = $args['status'];
-		}
-		if ( ! empty( $args['form_id'] ) ) {
-			$where[]  = 'form_id = %s';
-			$params[] = $args['form_id'];
-		}
-		$where = implode( ' AND ', $where );
+		$status  = (string) ( $args['status'] ?? '' );
+		$form_id = (string) ( $args['form_id'] ?? '' );
 
-		// $where only holds fixed SQL with placeholders; values go through prepare().
-		// phpcs:disable WordPress.DB.PreparedSQL.InterpolatedNotPrepared
-		$total = (int) $wpdb->get_var( $wpdb->prepare( "SELECT COUNT(*) FROM %i WHERE {$where}", ...$params ) );
+		// Empty filters match everything; MySQL folds the constant comparisons, so indexes still apply.
+		$total = (int) $wpdb->get_var(
+			$wpdb->prepare(
+				"SELECT COUNT(*) FROM %i WHERE ( %s = '' OR status = %s ) AND ( %s = '' OR form_id = %s )",
+				self::table(),
+				$status,
+				$status,
+				$form_id,
+				$form_id
+			)
+		);
 		$rows  = $wpdb->get_results(
-			// phpcs:ignore WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- Placeholders and values are built together above.
-			$wpdb->prepare( "SELECT * FROM %i WHERE {$where} ORDER BY created_at DESC, id DESC LIMIT %d OFFSET %d", ...array_merge( $params, array( $per_page, $offset ) ) ),
+			$wpdb->prepare(
+				"SELECT * FROM %i WHERE ( %s = '' OR status = %s ) AND ( %s = '' OR form_id = %s ) ORDER BY created_at DESC, id DESC LIMIT %d OFFSET %d",
+				self::table(),
+				$status,
+				$status,
+				$form_id,
+				$form_id,
+				$per_page,
+				$offset
+			),
 			ARRAY_A
 		);
-		// phpcs:enable WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 
 		return array(
 			'items' => array_map( array( self::class, 'hydrate' ), (array) $rows ),
@@ -178,23 +184,22 @@ final class Leads {
 	public function batch( array $filters, int $after, int $limit ): array {
 		global $wpdb;
 
-		$where  = array( 'id > %d' );
-		$params = array( self::table(), $after );
-		if ( ! empty( $filters['status'] ) ) {
-			$where[]  = 'status = %s';
-			$params[] = $filters['status'];
-		}
-		if ( ! empty( $filters['form_id'] ) ) {
-			$where[]  = 'form_id = %s';
-			$params[] = $filters['form_id'];
-		}
-		$where    = implode( ' AND ', $where );
-		$params[] = $limit;
+		$status  = (string) ( $filters['status'] ?? '' );
+		$form_id = (string) ( $filters['form_id'] ?? '' );
 
-		// $where only holds fixed SQL with placeholders; values go through prepare().
-		// phpcs:disable WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber
-		$rows = $wpdb->get_results( $wpdb->prepare( "SELECT * FROM %i WHERE {$where} ORDER BY id ASC LIMIT %d", ...$params ), ARRAY_A );
-		// phpcs:enable WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber
+		$rows = $wpdb->get_results(
+			$wpdb->prepare(
+				"SELECT * FROM %i WHERE id > %d AND ( %s = '' OR status = %s ) AND ( %s = '' OR form_id = %s ) ORDER BY id ASC LIMIT %d",
+				self::table(),
+				$after,
+				$status,
+				$status,
+				$form_id,
+				$form_id,
+				$limit
+			),
+			ARRAY_A
+		);
 
 		return array_map( array( self::class, 'hydrate' ), (array) $rows );
 	}

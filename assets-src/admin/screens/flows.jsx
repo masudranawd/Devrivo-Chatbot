@@ -450,7 +450,7 @@ export default function Flows( { notify, setDirty } ) {
 													size="small"
 													icon="arrow-up-alt2"
 													label={ sprintf(
-														/* translators: %s: Choice label. */
+														/* translators: %s: Item name. */
 														__(
 															'Move “%s” up',
 															'devrivo-chatbot'
@@ -474,7 +474,7 @@ export default function Flows( { notify, setDirty } ) {
 													size="small"
 													icon="arrow-down-alt2"
 													label={ sprintf(
-														/* translators: %s: Choice label. */
+														/* translators: %s: Item name. */
 														__(
 															'Move “%s” down',
 															'devrivo-chatbot'
@@ -512,7 +512,7 @@ export default function Flows( { notify, setDirty } ) {
 													}
 												>
 													{ sprintf(
-														/* translators: %s: Choice label. */
+														/* translators: %s: Item name. */
 														__(
 															'Remove “%s”',
 															'devrivo-chatbot'
@@ -660,7 +660,7 @@ export default function Flows( { notify, setDirty } ) {
 					<>
 						<p className="description">
 							{ sprintf(
-								/* translators: %s: Flow ID. */
+								/* translators: %s: Item ID. */
 								__( 'ID: %s', 'devrivo-chatbot' ),
 								current
 							) }

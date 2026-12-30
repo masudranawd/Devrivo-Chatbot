@@ -108,6 +108,23 @@ final class PluginTest extends WP_UnitTestCase {
 		$this->assertNotFalse( get_option( Activator::SCHEMA_OPTION ) );
 	}
 
+	public function test_uninstall_deletes_transients_without_opt_in(): void {
+		if ( wp_using_ext_object_cache() ) {
+			$this->markTestSkipped( 'Transients live in the object cache, not the options table.' );
+		}
+		set_transient( 'devrivo_chatbot_rl_test', array( 'count' => 1 ), HOUR_IN_SECONDS );
+		set_transient( 'devrivo_chatbot_models_test', array( 'm' ), HOUR_IN_SECONDS );
+		set_transient( 'other_plugin_test', 'keep', HOUR_IN_SECONDS );
+
+		Uninstaller::uninstall();
+		wp_cache_flush();
+
+		$this->assertFalse( get_transient( 'devrivo_chatbot_rl_test' ) );
+		$this->assertFalse( get_transient( 'devrivo_chatbot_models_test' ) );
+		$this->assertSame( 'keep', get_transient( 'other_plugin_test' ) );
+		$this->assertNotFalse( get_option( Activator::SCHEMA_OPTION ) );
+	}
+
 	public function test_uninstall_removes_data_with_opt_in(): void {
 		Plugin::instance()->settings()->update( array( 'privacy' => array( 'delete_data_on_uninstall' => true ) ) );
 
