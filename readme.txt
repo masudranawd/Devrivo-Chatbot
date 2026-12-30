@@ -72,7 +72,7 @@ It works on any kind of site: service businesses, healthcare and clinics, agenci
 
 = Built the WordPress way =
 
-* **Lightweight:** a small loader (about 7 KB) shows the launcher; the full widget loads only when a visitor interacts or the browser is idle. Nothing loads on pages where the widget is hidden, and admin scripts load only on the plugin's own screens.
+* **Lightweight:** a small loader (about 7 KB) shows the launcher; the full widget loads only when a visitor interacts or the browser is idle. Nothing loads on pages where the widget is hidden, and the admin app loads only on the plugin's own screens.
 * **Local assets only:** scripts, styles and the font are bundled with the plugin. Nothing is loaded from a CDN or Google Fonts.
 * **Native admin:** built with WordPress's own React components, so it looks and feels like the rest of wp-admin.
 * **Secure by default:** capability checks and nonces on admin actions, validated and sanitised settings, prepared database queries, and rate-limited, spam-protected public endpoints. Site content and visitor messages are treated as data, never as instructions to the AI.
@@ -125,7 +125,7 @@ Site owners are responsible for reviewing their chosen provider's terms and for 
 
 1. In your WordPress admin, go to Plugins → Add New Plugin and search for "DevRivo Chatbot".
 2. Click Install Now, then Activate.
-3. Click "Set up your assistant" in the notice on the Plugins screen, or "Start setup" on the DevRivo Chatbot dashboard. The wizard walks you through your business details, a preset, AI (optional), appearance, the knowledge index and a test question before you turn the assistant on.
+3. Click "Set up your assistant" in the notice on the Plugins screen, or "Start setup" on the DevRivo Chatbot dashboard. The wizard walks you through a preset, your business details, AI (optional), appearance, the knowledge index and a test question before you turn the assistant on.
 4. Optional, for AI mode: install an AI provider plugin (AI Provider for Anthropic, AI Provider for Google or AI Provider for OpenAI), add your key under Settings → Connectors, then choose the provider, a model and a monthly token limit in DevRivo Chatbot → AI.
 
 **Requirements:** WordPress 7.0 or later and PHP 8.1 or later. AI mode uses the AI Client included in WordPress 7.0.
